@@ -1,0 +1,19 @@
+{"plugins": [],
+ "package": "mceliece",
+ "options": {"autoImplicit": false},
+ "name": "Poly",
+ "isModule": false,
+ "importArts":
+ {"Vec":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Vec.olean"],
+  "Range":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Range.olean"],
+  "Mat":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Mat.olean"],
+  "Hadamard":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Hadamard.olean"],
+  "GF":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/GF.olean"],
+  "Exp":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Exp.olean"]},
+ "dynlibs": []}

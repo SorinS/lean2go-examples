@@ -1,0 +1,7 @@
+{"plugins": [],
+ "package": "mceliece",
+ "options": {"autoImplicit": false},
+ "name": "Exp",
+ "isModule": false,
+ "importArts": {},
+ "dynlibs": []}

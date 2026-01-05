@@ -1,0 +1,7 @@
+{"plugins": [],
+ "package": "rc4",
+ "options": {"autoImplicit": false},
+ "name": "RC4",
+ "isModule": false,
+ "importArts": {},
+ "dynlibs": []}

@@ -1,0 +1,28 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["efcdb38fe92eba3e.olean"],
+  "i": "aa821f7c741a80f5.ilean",
+  "c": "2764d52849b8aab2.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/.lake/build/lib/lean /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1/bin/lean /Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/Keccak.lean -o /Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/.lake/build/lib/lean/Keccak.olean -i /Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/.lake/build/lib/lean/Keccak.ilean -c /Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/.lake/build/ir/Keccak.c --setup /Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/.lake/build/ir/Keccak.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Keccak:deps",
+   [["deps",
+     [["shake256/Keccak:extraDep",
+       [["@shake256:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.27.0, commit 2fcce7258eeb6e324366bc25f9058293b04b7547",
+   "6f43b597efea5d4c"],
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/Keccak.lean",
+   "c97bc44264a75475"],
+  ["options", [["-DautoImplicit=false", "4a85acb881fd49d0"]]],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "bac3a9cfaebf889c"}

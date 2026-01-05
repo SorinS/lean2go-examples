@@ -1,0 +1,9 @@
+{"plugins": [],
+ "package": "mceliece",
+ "options": {"autoImplicit": false},
+ "name": "Shake256",
+ "isModule": false,
+ "importArts":
+ {"Keccak":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Keccak.olean"]},
+ "dynlibs": []}

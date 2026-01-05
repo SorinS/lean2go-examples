@@ -1,0 +1,5465 @@
+{"version": 1,
+ "imports": ["Init", "Range", "Hadamard"],
+ "format": "ir",
+ "decls":
+ [{"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "usize"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.extractN!",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.extractN!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.decideEq._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.instDecidableEqImpl._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.replicate._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.replicate._redArg._lam_0._boxed",
+     "args": [{"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Vec.generate._redArg",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 3}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.iterate.go._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.iterate.go",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.zero._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.replicate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.zip._redArg._lam_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.getInternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "erased"}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.getInternalBorrowed",
+      "args":
+      [{"kind": "erased"},
+       {"kind": "var", "id": {"idx": 2}},
+       {"kind": "var", "id": {"idx": 4}},
+       {"kind": "erased"}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 6},
+      "persistent": false,
+      "n": 1,
+      "kind": "inc",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 5},
+       "persistent": false,
+       "n": 1,
+       "kind": "inc",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 7},
+        "value":
+        {"x": {"idx": 3},
+         "kind": "ap",
+         "args":
+         [{"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 6}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value": {"x": {"idx": 3}, "kind": "unbox"},
+    "type": {"kind": "usize"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 6},
+      "value": {"x": {"idx": 4}, "kind": "unbox"},
+      "type": {"kind": "usize"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 7},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0._redArg",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 6}}]},
+        "type": {"kind": "uint8"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 2},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body":
+         {"x": {"idx": 8},
+          "value": {"x": {"idx": 7}, "type": {"kind": "uint8"}, "kind": "box"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.get!._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.get!InternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.iterate._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap", "fn": "Vec.generate._redArg._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "value":
+     {"kind": "fap",
+      "fn": "Vec.iterate.go._redArg",
+      "args":
+      [{"kind": "var", "id": {"idx": 2}},
+       {"kind": "var", "id": {"idx": 1}},
+       {"kind": "var", "id": {"idx": 4}},
+       {"kind": "var", "id": {"idx": 3}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instHadamardProductOfHMul",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.hadProd._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.flatten._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.flatten",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.any._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.any._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 4},
+      "value": {"x": {"idx": 3}, "type": {"kind": "uint8"}, "kind": "box"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.extractN!.go._redArg",
+   "kind": "fdecl",
+   "body":
+   {"value":
+    {"x": {"idx": 8},
+     "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 9},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.add",
+       "args":
+       [{"kind": "var", "id": {"idx": 5}}, {"kind": "var", "id": {"idx": 8}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 10},
+        "value":
+        {"kind": "fap",
+         "fn": "Array.push",
+         "args":
+         [{"kind": "erased"},
+          {"kind": "var", "id": {"idx": 6}},
+          {"kind": "var", "id": {"idx": 7}}]},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 11},
+         "value":
+         {"kind": "fap",
+          "fn": "Vec.extractN!.go._redArg",
+          "args":
+          [{"kind": "var", "id": {"idx": 1}},
+           {"kind": "var", "id": {"idx": 2}},
+           {"kind": "var", "id": {"idx": 3}},
+           {"kind": "var", "id": {"idx": 4}},
+           {"kind": "var", "id": {"idx": 9}},
+           {"kind": "var", "id": {"idx": 10}}]},
+         "type": {"kind": "object"},
+         "kind": "vdecl",
+         "body": {"x": {"kind": "var", "id": {"idx": 11}}, "kind": "ret"}}}}}},
+    "params": [{"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+    "kind": "jdecl",
+    "jp": {"idx": 12},
+    "body":
+    {"x": {"idx": 13},
+     "value":
+     {"kind": "fap",
+      "fn": "Nat.decLt",
+      "args":
+      [{"kind": "var", "id": {"idx": 5}}, {"kind": "var", "id": {"idx": 4}}]},
+     "type": {"kind": "uint8"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 13},
+      "kind": "case",
+      "alts":
+      [{"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+        "body":
+        {"x": {"idx": 5},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 1},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": true,
+          "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+        "body":
+        {"x": {"idx": 14},
+         "value":
+         {"kind": "fap",
+          "fn": "Nat.add",
+          "args":
+          [{"kind": "var", "id": {"idx": 3}},
+           {"kind": "var", "id": {"idx": 5}}]},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 15},
+          "value":
+          {"kind": "fap",
+           "fn": "Array.size",
+           "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 2}}]},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 16},
+           "value":
+           {"kind": "fap",
+            "fn": "Nat.decLt",
+            "args":
+            [{"kind": "var", "id": {"idx": 14}},
+             {"kind": "var", "id": {"idx": 15}}]},
+           "type": {"kind": "uint8"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 16},
+            "kind": "case",
+            "alts":
+            [{"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.false",
+               "cidx": 0},
+              "body":
+              {"x": {"idx": 14},
+               "persistent": false,
+               "n": 1,
+               "kind": "dec",
+               "checkRef": true,
+               "body":
+               {"x": {"idx": 1},
+                "persistent": false,
+                "n": 1,
+                "kind": "inc",
+                "checkRef": true,
+                "body":
+                {"kind": "jmp",
+                 "jp": {"idx": 12},
+                 "args": [{"kind": "var", "id": {"idx": 1}}]}}}},
+             {"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.true",
+               "cidx": 1},
+              "body":
+              {"x": {"idx": 1},
+               "persistent": false,
+               "n": 1,
+               "kind": "inc",
+               "checkRef": true,
+               "body":
+               {"x": {"idx": 17},
+                "value":
+                {"kind": "fap",
+                 "fn": "Array.get!InternalBorrowed",
+                 "args":
+                 [{"kind": "erased"},
+                  {"kind": "var", "id": {"idx": 1}},
+                  {"kind": "var", "id": {"idx": 2}},
+                  {"kind": "var", "id": {"idx": 14}}]},
+                "type": {"kind": "tobject"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 14},
+                 "persistent": false,
+                 "n": 1,
+                 "kind": "dec",
+                 "checkRef": true,
+                 "body":
+                 {"x": {"idx": 17},
+                  "persistent": false,
+                  "n": 1,
+                  "kind": "inc",
+                  "checkRef": true,
+                  "body":
+                  {"kind": "jmp",
+                   "jp": {"idx": 12},
+                   "args":
+                   [{"kind": "var", "id": {"idx": 17}}]}}}}}}]}}}}}]}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.push._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.push",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.add._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zip._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.sub!._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.sub!",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 4},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.add",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zip._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.instFunctor._lam_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "pap",
+     "fn": "Function.const._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 7},
+     "value":
+     {"kind": "fap",
+      "fn": "Vec.map._redArg",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}},
+       {"kind": "var", "id": {"idx": 6}},
+       {"kind": "var", "id": {"idx": 5}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.replicate._redArg._lam_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.replicate._redArg._lam_0",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 1},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.flatten._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.flatten._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.generate",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.generate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.generate.go._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.generate.go._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.map._redArg._lam_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.map._redArg._lam_0",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 1},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.smul._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"x": {"idx": 1},
+     "kind": "ap",
+     "args": [{"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "value":
+     {"kind": "fap",
+      "fn": "Vec.map._redArg",
+      "args":
+      [{"kind": "var", "id": {"idx": 2}},
+       {"kind": "var", "id": {"idx": 5}},
+       {"kind": "var", "id": {"idx": 4}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instHAdd._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.add._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.zip._redArg._lam_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zip._redArg._lam_0",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 1},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": false,
+       "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.instDecidableEq._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.instDecidableEq._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 5},
+       "value": {"x": {"idx": 4}, "type": {"kind": "uint8"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.flatten._redArg._lam_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.flatten._redArg._lam_0",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 1},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.replicate",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.replicate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.zip",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zip._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.sub!._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.sub!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.generate._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.generate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.get!._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.get!",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 4},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 3},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.hadProd",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zip._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "erased"}, "borrow": false}],
+   "name": "Vec.generate.go",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.generate.go._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.qsort._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.qsort",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.map",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.map._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value": {"x": {"idx": 4}, "kind": "unbox"},
+    "type": {"kind": "usize"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 7},
+      "value": {"x": {"idx": 5}, "kind": "unbox"},
+      "type": {"kind": "usize"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 8},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 6}},
+          {"kind": "var", "id": {"idx": 7}}]},
+        "type": {"kind": "uint8"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 3},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body":
+         {"x": {"idx": 9},
+          "value": {"x": {"idx": 8}, "type": {"kind": "uint8"}, "kind": "box"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.append._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.append._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.add._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.add._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.xorAt!._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.xorAt!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.foldl._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.foldl._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.append._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.append",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 3},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 2},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.smul._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.smul._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.get._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.get",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 3},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 2},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.set!._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.set!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instHAppendHAddNat",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.append._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.zero._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zero",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instInhabited._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.instInhabited._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.instFunctor._lam_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.map._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instHadamardProductOfHMul._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.hadProd._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.get!",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.get!InternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.iterate",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.iterate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.zip._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zip",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.zip._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zip._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.xorAt!._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.get!InternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 7},
+      "value":
+      {"x": {"idx": 5},
+       "kind": "ap",
+       "args":
+       [{"kind": "var", "id": {"idx": 6}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 8},
+       "value":
+       {"kind": "fap",
+        "fn": "Array.set!",
+        "args":
+        [{"kind": "erased"},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 7}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.generate.go._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.generate.go",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.append._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.append._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.zero",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.replicate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.foldl._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.size",
+      "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 3}}]},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 6},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.decLt",
+       "args":
+       [{"kind": "var", "id": {"idx": 4}}, {"kind": "var", "id": {"idx": 5}}]},
+      "type": {"kind": "uint8"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "kind": "case",
+       "alts":
+       [{"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+         "body":
+         {"x": {"idx": 1},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": true,
+          "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}},
+        {"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+         "body":
+         {"x": {"idx": 7},
+          "value":
+          {"kind": "fap",
+           "fn": "Nat.decLe",
+           "args":
+           [{"kind": "var", "id": {"idx": 5}},
+            {"kind": "var", "id": {"idx": 5}}]},
+          "type": {"kind": "uint8"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 7},
+           "kind": "case",
+           "alts":
+           [{"kind": "ctor",
+             "info":
+             {"usize": 0,
+              "ssize": 0,
+              "size": 0,
+              "name": "Bool.false",
+              "cidx": 0},
+             "body":
+             {"x": {"idx": 1},
+              "persistent": false,
+              "n": 1,
+              "kind": "dec",
+              "checkRef": true,
+              "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}},
+            {"kind": "ctor",
+             "info":
+             {"usize": 0,
+              "ssize": 0,
+              "size": 0,
+              "name": "Bool.true",
+              "cidx": 1},
+             "body":
+             {"x": {"idx": 8},
+              "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+              "type": {"kind": "usize"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 9},
+               "value":
+               {"kind": "fap",
+                "fn": "USize.ofNat",
+                "args": [{"kind": "var", "id": {"idx": 5}}]},
+               "type": {"kind": "usize"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 10},
+                "value":
+                {"kind": "fap",
+                 "fn":
+                 "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0._redArg",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 1}},
+                  {"kind": "var", "id": {"idx": 3}},
+                  {"kind": "var", "id": {"idx": 8}},
+                  {"kind": "var", "id": {"idx": 9}},
+                  {"kind": "var", "id": {"idx": 2}}]},
+                "type": {"kind": "tobject"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"kind": "var", "id": {"idx": 10}},
+                 "kind": "ret"}}}}}]}}}]}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "usize"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.add!._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.add!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.hadProd._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.hadProd",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "usize"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "USize.decEq",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "kind": "case",
+     "alts":
+     [{"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+       "body":
+       {"x": {"idx": 6},
+        "value":
+        {"kind": "fap",
+         "fn": "Array.uget",
+         "args":
+         [{"kind": "erased"},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "erased"}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 1},
+         "persistent": false,
+         "n": 1,
+         "kind": "inc",
+         "checkRef": false,
+         "body":
+         {"x": {"idx": 7},
+          "value":
+          {"x": {"idx": 1},
+           "kind": "ap",
+           "args": [{"kind": "var", "id": {"idx": 6}}]},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 8},
+           "value": {"x": {"idx": 7}, "kind": "unbox"},
+           "type": {"kind": "uint8"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 8},
+            "kind": "case",
+            "alts":
+            [{"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.false",
+               "cidx": 0},
+              "body":
+              {"x": {"idx": 9},
+               "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+               "type": {"kind": "usize"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 10},
+                "value":
+                {"kind": "fap",
+                 "fn": "USize.add",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 3}},
+                  {"kind": "var", "id": {"idx": 9}}]},
+                "type": {"kind": "usize"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 11},
+                 "value":
+                 {"kind": "fap",
+                  "fn":
+                  "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0._redArg",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 1}},
+                   {"kind": "var", "id": {"idx": 2}},
+                   {"kind": "var", "id": {"idx": 10}},
+                   {"kind": "var", "id": {"idx": 4}}]},
+                 "type": {"kind": "uint8"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"kind": "var", "id": {"idx": 11}}, "kind": "ret"}}}}},
+             {"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.true",
+               "cidx": 1},
+              "body":
+              {"x": {"idx": 1},
+               "persistent": false,
+               "n": 1,
+               "kind": "dec",
+               "checkRef": false,
+               "body":
+               {"x": {"idx": 12},
+                "value": {"x": {"idx": 7}, "kind": "unbox"},
+                "type": {"kind": "uint8"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"kind": "var", "id": {"idx": 12}},
+                 "kind": "ret"}}}}]}}}}}},
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+       "body":
+       {"x": {"idx": 1},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": false,
+        "body":
+        {"x": {"idx": 13},
+         "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+         "type": {"kind": "uint8"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"kind": "var", "id": {"idx": 13}}, "kind": "ret"}}}}]}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.all",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.all._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.add!._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.get!InternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 7},
+      "value":
+      {"x": {"idx": 2},
+       "kind": "ap",
+       "args":
+       [{"kind": "var", "id": {"idx": 6}}, {"kind": "var", "id": {"idx": 5}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 8},
+       "value":
+       {"kind": "fap",
+        "fn": "Array.set!",
+        "args":
+        [{"kind": "erased"},
+         {"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 4}},
+         {"kind": "var", "id": {"idx": 7}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.map._redArg._lam_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.getInternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "erased"}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"x": {"idx": 2},
+       "kind": "ap",
+       "args": [{"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.extractN!._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.extractN!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 3},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 2},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": false,
+       "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.map._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.map",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.sub!",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.sub!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.any._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.any",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 6},
+       "value": {"x": {"idx": 5}, "type": {"kind": "uint8"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "erased"}, "borrow": false}],
+   "name": "Vec.iterate.go",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.iterate.go._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.smul._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.smul",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.zip._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.zip._redArg._lam_0._boxed",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "value":
+     {"kind": "fap",
+      "fn": "Vec.generate._redArg",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 5}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.xorAt!._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.xorAt!",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 3},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.get._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.get._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 1},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.generate._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.generate",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.decideEq",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.instDecidableEqImpl._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.any._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.size",
+      "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.decLt",
+       "args":
+       [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "uint8"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "kind": "case",
+       "alts":
+       [{"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+         "body":
+         {"x": {"idx": 1},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": false,
+          "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+        {"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+         "body":
+         {"x": {"idx": 5},
+          "kind": "case",
+          "alts":
+          [{"kind": "ctor",
+            "info":
+            {"usize": 0,
+             "ssize": 0,
+             "size": 0,
+             "name": "Bool.false",
+             "cidx": 0},
+            "body":
+            {"x": {"idx": 1},
+             "persistent": false,
+             "n": 1,
+             "kind": "dec",
+             "checkRef": false,
+             "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+           {"kind": "ctor",
+            "info":
+            {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+            "body":
+            {"x": {"idx": 6},
+             "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+             "type": {"kind": "usize"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 7},
+              "value":
+              {"kind": "fap",
+               "fn": "USize.ofNat",
+               "args": [{"kind": "var", "id": {"idx": 4}}]},
+              "type": {"kind": "usize"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 8},
+               "value":
+               {"kind": "fap",
+                "fn":
+                "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0._redArg",
+                "args":
+                [{"kind": "var", "id": {"idx": 1}},
+                 {"kind": "var", "id": {"idx": 2}},
+                 {"kind": "var", "id": {"idx": 6}},
+                 {"kind": "var", "id": {"idx": 7}}]},
+               "type": {"kind": "uint8"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"kind": "var", "id": {"idx": 8}},
+                "kind": "ret"}}}}}]}}]}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.decideEq._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.decideEq",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 4},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 3},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 7},
+        "value": {"x": {"idx": 6}, "type": {"kind": "uint8"}, "kind": "box"},
+        "type": {"kind": "tagged"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.decideEq._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.decideEq._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 5},
+       "value": {"x": {"idx": 4}, "type": {"kind": "uint8"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instHMul._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.smul._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "USize.decEq",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "kind": "case",
+     "alts":
+     [{"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+       "body":
+       {"x": {"idx": 7},
+        "value":
+        {"kind": "fap",
+         "fn": "Array.uget",
+         "args":
+         [{"kind": "erased"},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "erased"}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 1},
+         "persistent": false,
+         "n": 1,
+         "kind": "inc",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"x": {"idx": 1},
+           "kind": "ap",
+           "args":
+           [{"kind": "var", "id": {"idx": 5}},
+            {"kind": "var", "id": {"idx": 7}}]},
+          "type": {"kind": "tobject"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 9},
+           "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+           "type": {"kind": "usize"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 10},
+            "value":
+            {"kind": "fap",
+             "fn": "USize.add",
+             "args":
+             [{"kind": "var", "id": {"idx": 3}},
+              {"kind": "var", "id": {"idx": 9}}]},
+            "type": {"kind": "usize"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 11},
+             "value":
+             {"kind": "fap",
+              "fn":
+              "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0._redArg",
+              "args":
+              [{"kind": "var", "id": {"idx": 1}},
+               {"kind": "var", "id": {"idx": 2}},
+               {"kind": "var", "id": {"idx": 10}},
+               {"kind": "var", "id": {"idx": 4}},
+               {"kind": "var", "id": {"idx": 8}}]},
+             "type": {"kind": "tobject"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"kind": "var", "id": {"idx": 11}}, "kind": "ret"}}}}}}}},
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+       "body":
+       {"x": {"idx": 1},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": true,
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}]}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "usize"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "USize.decEq",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "kind": "case",
+     "alts":
+     [{"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+       "body":
+       {"x": {"idx": 6},
+        "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+        "type": {"kind": "uint8"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value":
+         {"kind": "fap",
+          "fn": "Array.uget",
+          "args":
+          [{"kind": "erased"},
+           {"kind": "var", "id": {"idx": 2}},
+           {"kind": "var", "id": {"idx": 3}},
+           {"kind": "erased"}]},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 1},
+          "persistent": false,
+          "n": 1,
+          "kind": "inc",
+          "checkRef": false,
+          "body":
+          {"x": {"idx": 8},
+           "value":
+           {"x": {"idx": 1},
+            "kind": "ap",
+            "args": [{"kind": "var", "id": {"idx": 7}}]},
+           "type": {"kind": "tagged"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 9},
+            "value": {"x": {"idx": 8}, "kind": "unbox"},
+            "type": {"kind": "uint8"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 9},
+             "kind": "case",
+             "alts":
+             [{"kind": "ctor",
+               "info":
+               {"usize": 0,
+                "ssize": 0,
+                "size": 0,
+                "name": "Bool.false",
+                "cidx": 0},
+               "body":
+               {"x": {"idx": 1},
+                "persistent": false,
+                "n": 1,
+                "kind": "dec",
+                "checkRef": false,
+                "body":
+                {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+              {"kind": "ctor",
+               "info":
+               {"usize": 0,
+                "ssize": 0,
+                "size": 0,
+                "name": "Bool.true",
+                "cidx": 1},
+               "body":
+               {"x": {"idx": 5},
+                "kind": "case",
+                "alts":
+                [{"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Bool.false",
+                   "cidx": 0},
+                  "body":
+                  {"x": {"idx": 10},
+                   "value":
+                   {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+                   "type": {"kind": "usize"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 11},
+                    "value":
+                    {"kind": "fap",
+                     "fn": "USize.add",
+                     "args":
+                     [{"kind": "var", "id": {"idx": 3}},
+                      {"kind": "var", "id": {"idx": 10}}]},
+                    "type": {"kind": "usize"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 12},
+                     "value":
+                     {"kind": "fap",
+                      "fn":
+                      "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0._redArg",
+                      "args":
+                      [{"kind": "var", "id": {"idx": 1}},
+                       {"kind": "var", "id": {"idx": 2}},
+                       {"kind": "var", "id": {"idx": 11}},
+                       {"kind": "var", "id": {"idx": 4}}]},
+                     "type": {"kind": "uint8"},
+                     "kind": "vdecl",
+                     "body":
+                     {"x": {"kind": "var", "id": {"idx": 12}},
+                      "kind": "ret"}}}}},
+                 {"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Bool.true",
+                   "cidx": 1},
+                  "body":
+                  {"x": {"idx": 1},
+                   "persistent": false,
+                   "n": 1,
+                   "kind": "dec",
+                   "checkRef": false,
+                   "body":
+                   {"x": {"kind": "var", "id": {"idx": 6}},
+                    "kind": "ret"}}}]}}]}}}}}}},
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+       "body":
+       {"x": {"idx": 1},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": false,
+        "body":
+        {"x": {"idx": 13},
+         "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+         "type": {"kind": "uint8"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"kind": "var", "id": {"idx": 13}}, "kind": "ret"}}}}]}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.extractN!._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.extractN!",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 5},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 4},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": false,
+       "body":
+       {"x": {"idx": 3},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": true,
+        "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.generate._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap", "fn": "Vec.generate._redArg._closed_0", "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Vec.generate.go._redArg",
+       "args":
+       [{"kind": "var", "id": {"idx": 1}},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 3}},
+        {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.foldl",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.foldl._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.add!._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.add!",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 4},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.foldl._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.foldl",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 3},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.flatten",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.flatten._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.instDecidableEq._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.instDecidableEq",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 4},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 3},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 7},
+        "value": {"x": {"idx": 6}, "type": {"kind": "uint8"}, "kind": "box"},
+        "type": {"kind": "tagged"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.extractN!._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "value":
+     {"kind": "fap", "fn": "Vec.generate._redArg._closed_0", "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 7},
+      "value":
+      {"kind": "fap",
+       "fn": "Vec.extractN!.go._redArg",
+       "args":
+       [{"kind": "var", "id": {"idx": 1}},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 3}},
+        {"kind": "var", "id": {"idx": 4}},
+        {"kind": "var", "id": {"idx": 5}},
+        {"kind": "var", "id": {"idx": 6}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.push",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.push",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 8}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 9}, "type": {"kind": "erased"}, "borrow": false}],
+   "name": "Vec.extractN!.go",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 10},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.extractN!.go._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}},
+      {"kind": "var", "id": {"idx": 8}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 10}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.all._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.all._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 4},
+      "value": {"x": {"idx": 3}, "type": {"kind": "uint8"}, "kind": "box"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.instDecidableEq._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.instDecidableEqImpl._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instHMul",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.smul._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instHAdd",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.add._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "erased"},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 8}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 9}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.extractN!.go._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 10},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.extractN!.go",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}},
+      {"kind": "var", "id": {"idx": 8}},
+      {"kind": "var", "id": {"idx": 9}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 5},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 4},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": false,
+       "body":
+       {"x": {"idx": 3},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": true,
+        "body": {"x": {"kind": "var", "id": {"idx": 10}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.hadProd._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.hadProd._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.map._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.map._redArg._lam_0._boxed",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "value":
+     {"kind": "fap",
+      "fn": "Vec.generate._redArg",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 4}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.flatten._redArg._lam_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Nat.div",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.getInternalBorrowed",
+      "args":
+      [{"kind": "erased"},
+       {"kind": "var", "id": {"idx": 2}},
+       {"kind": "var", "id": {"idx": 4}},
+       {"kind": "erased"}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 6},
+       "value":
+       {"kind": "fap",
+        "fn": "Nat.mod",
+        "args":
+        [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "tobject"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 7},
+        "value":
+        {"kind": "fap",
+         "fn": "Array.getInternalBorrowed",
+         "args":
+         [{"kind": "erased"},
+          {"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 6}},
+          {"kind": "erased"}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 6},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 7},
+          "persistent": false,
+          "n": 1,
+          "kind": "inc",
+          "checkRef": true,
+          "body":
+          {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.push._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.push",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.xorAt!",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.xorAt!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.qsort._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.size",
+     "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.decEq",
+       "args":
+       [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "uint8"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "kind": "case",
+       "alts":
+       [{"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+         "body":
+         {"x": {"idx": 6},
+          "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 7},
+           "value":
+           {"kind": "fap",
+            "fn": "Nat.sub",
+            "args":
+            [{"kind": "var", "id": {"idx": 3}},
+             {"kind": "var", "id": {"idx": 6}}]},
+           "type": {"kind": "tobject"},
+           "kind": "vdecl",
+           "body":
+           {"value":
+            {"x": {"idx": 9},
+             "value":
+             {"kind": "fap",
+              "fn": "Nat.decLe",
+              "args":
+              [{"kind": "var", "id": {"idx": 8}},
+               {"kind": "var", "id": {"idx": 7}}]},
+             "type": {"kind": "uint8"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 9},
+              "kind": "case",
+              "alts":
+              [{"kind": "ctor",
+                "info":
+                {"usize": 0,
+                 "ssize": 0,
+                 "size": 0,
+                 "name": "Bool.false",
+                 "cidx": 0},
+                "body":
+                {"x": {"idx": 7},
+                 "persistent": false,
+                 "n": 1,
+                 "kind": "dec",
+                 "checkRef": true,
+                 "body":
+                 {"x": {"idx": 8},
+                  "persistent": false,
+                  "n": 1,
+                  "kind": "inc",
+                  "checkRef": true,
+                  "body":
+                  {"x": {"idx": 10},
+                   "value":
+                   {"kind": "fap",
+                    "fn":
+                    "_private.Init.Data.Array.QSort.Basic.0.Array.qsort.sort._redArg",
+                    "args":
+                    [{"kind": "var", "id": {"idx": 2}},
+                     {"kind": "var", "id": {"idx": 1}},
+                     {"kind": "var", "id": {"idx": 8}},
+                     {"kind": "var", "id": {"idx": 8}}]},
+                   "type": {"kind": "object"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 8},
+                    "persistent": false,
+                    "n": 1,
+                    "kind": "dec",
+                    "checkRef": true,
+                    "body":
+                    {"x": {"kind": "var", "id": {"idx": 10}},
+                     "kind": "ret"}}}}}},
+               {"kind": "ctor",
+                "info":
+                {"usize": 0,
+                 "ssize": 0,
+                 "size": 0,
+                 "name": "Bool.true",
+                 "cidx": 1},
+                "body":
+                {"x": {"idx": 11},
+                 "value":
+                 {"kind": "fap",
+                  "fn":
+                  "_private.Init.Data.Array.QSort.Basic.0.Array.qsort.sort._redArg",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 2}},
+                   {"kind": "var", "id": {"idx": 1}},
+                   {"kind": "var", "id": {"idx": 8}},
+                   {"kind": "var", "id": {"idx": 7}}]},
+                 "type": {"kind": "object"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 7},
+                  "persistent": false,
+                  "n": 1,
+                  "kind": "dec",
+                  "checkRef": true,
+                  "body":
+                  {"x": {"kind": "var", "id": {"idx": 11}},
+                   "kind": "ret"}}}}]}},
+            "params":
+            [{"x": {"idx": 8}, "type": {"kind": "tobject"}, "borrow": false}],
+            "kind": "jdecl",
+            "jp": {"idx": 12},
+            "body":
+            {"x": {"idx": 13},
+             "value":
+             {"kind": "fap",
+              "fn": "Nat.decLe",
+              "args":
+              [{"kind": "var", "id": {"idx": 4}},
+               {"kind": "var", "id": {"idx": 7}}]},
+             "type": {"kind": "uint8"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 13},
+              "kind": "case",
+              "alts":
+              [{"kind": "ctor",
+                "info":
+                {"usize": 0,
+                 "ssize": 0,
+                 "size": 0,
+                 "name": "Bool.false",
+                 "cidx": 0},
+                "body":
+                {"x": {"idx": 7},
+                 "persistent": false,
+                 "n": 1,
+                 "kind": "inc",
+                 "checkRef": true,
+                 "body":
+                 {"kind": "jmp",
+                  "jp": {"idx": 12},
+                  "args": [{"kind": "var", "id": {"idx": 7}}]}}},
+               {"kind": "ctor",
+                "info":
+                {"usize": 0,
+                 "ssize": 0,
+                 "size": 0,
+                 "name": "Bool.true",
+                 "cidx": 1},
+                "body":
+                {"kind": "jmp",
+                 "jp": {"idx": 12},
+                 "args": [{"kind": "var", "id": {"idx": 4}}]}}]}}}}}},
+        {"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+         "body":
+         {"x": {"idx": 2},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": false,
+          "body":
+          {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}}]}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.get",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.getInternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "erased"}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.extractN!.go._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.extractN!.go._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 3},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 2},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": false,
+       "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.sub!._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.get!InternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 7},
+      "value":
+      {"x": {"idx": 2},
+       "kind": "ap",
+       "args":
+       [{"kind": "var", "id": {"idx": 6}}, {"kind": "var", "id": {"idx": 5}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 8},
+       "value":
+       {"kind": "fap",
+        "fn": "Array.set!",
+        "args":
+        [{"kind": "erased"},
+         {"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 4}},
+         {"kind": "var", "id": {"idx": 7}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.instInhabited",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.replicate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Vec.generate._redArg._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.mkEmpty",
+      "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.get!._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.get!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.replicate._redArg._lam_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "persistent": false,
+    "n": 1,
+    "kind": "inc",
+    "checkRef": true,
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.append",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.append._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 4}}, {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.set!._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.set!",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.all._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.all",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 6},
+       "value": {"x": {"idx": 5}, "type": {"kind": "uint8"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.replicate._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.replicate",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.add._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.add",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.replicate._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.replicate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.map._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.map._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.instInhabited._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.replicate._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.zero._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zero._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value": {"x": {"idx": 3}, "kind": "unbox"},
+    "type": {"kind": "usize"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 6},
+      "value": {"x": {"idx": 4}, "kind": "unbox"},
+      "type": {"kind": "usize"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 7},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0._redArg",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 6}}]},
+        "type": {"kind": "uint8"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 2},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body":
+         {"x": {"idx": 8},
+          "value": {"x": {"idx": 7}, "type": {"kind": "uint8"}, "kind": "box"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.qsort",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.qsort._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 4}}, {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Vec.get._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.getInternalBorrowed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "erased"}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.instFunctor._lam_1._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.instFunctor._lam_1",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value": {"x": {"idx": 4}, "kind": "unbox"},
+    "type": {"kind": "usize"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 7},
+      "value": {"x": {"idx": 5}, "kind": "unbox"},
+      "type": {"kind": "usize"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 8},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.any.spec_0",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 6}},
+          {"kind": "var", "id": {"idx": 7}}]},
+        "type": {"kind": "uint8"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 3},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body":
+         {"x": {"idx": 9},
+          "value": {"x": {"idx": 8}, "type": {"kind": "uint8"}, "kind": "box"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instFunctor",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "persistent": false,
+    "n": 1,
+    "kind": "inc",
+    "checkRef": true,
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "pap",
+      "fn": "Vec.instFunctor._lam_0._boxed",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "pap",
+       "fn": "Vec.instFunctor._lam_1._boxed",
+       "args": [{"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 2, "name": "Functor.mk", "cidx": 0},
+        "args":
+        [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value": {"x": {"idx": 5}, "kind": "unbox"},
+    "type": {"kind": "usize"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 9},
+      "value": {"x": {"idx": 6}, "kind": "unbox"},
+      "type": {"kind": "usize"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 10},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 8}},
+          {"kind": "var", "id": {"idx": 9}},
+          {"kind": "var", "id": {"idx": 7}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 4},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body":
+         {"x": {"kind": "var", "id": {"idx": 10}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instInhabited._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.instInhabited",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.set!._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.set!",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.instHAppendHAddNat._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "pap",
+     "fn": "Vec.append._boxed",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.instFunctor._lam_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.instFunctor._lam_0",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.any",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.any._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.hadProd._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.zip._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.generate.go._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "Nat.decLt",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "kind": "case",
+     "alts":
+     [{"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+       "body":
+       {"x": {"idx": 3},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": true,
+        "body":
+        {"x": {"idx": 2},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+       "body":
+       {"x": {"idx": 6},
+        "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+        "type": {"kind": "tagged"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value":
+         {"kind": "fap",
+          "fn": "Nat.add",
+          "args":
+          [{"kind": "var", "id": {"idx": 3}},
+           {"kind": "var", "id": {"idx": 6}}]},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 2},
+          "persistent": false,
+          "n": 1,
+          "kind": "inc",
+          "checkRef": true,
+          "body":
+          {"x": {"idx": 8},
+           "value":
+           {"x": {"idx": 2},
+            "kind": "ap",
+            "args": [{"kind": "var", "id": {"idx": 3}}]},
+           "type": {"kind": "tobject"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 9},
+            "value":
+            {"kind": "fap",
+             "fn": "Array.push",
+             "args":
+             [{"kind": "erased"},
+              {"kind": "var", "id": {"idx": 4}},
+              {"kind": "var", "id": {"idx": 8}}]},
+            "type": {"kind": "object"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 10},
+             "value":
+             {"kind": "fap",
+              "fn": "Vec.generate.go._redArg",
+              "args":
+              [{"kind": "var", "id": {"idx": 1}},
+               {"kind": "var", "id": {"idx": 2}},
+               {"kind": "var", "id": {"idx": 7}},
+               {"kind": "var", "id": {"idx": 9}}]},
+             "type": {"kind": "object"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"kind": "var", "id": {"idx": 10}},
+              "kind": "ret"}}}}}}}}]}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.instDecidableEq",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.instDecidableEqImpl._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Vec.all._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.size",
+      "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.decLt",
+       "args":
+       [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "uint8"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "kind": "case",
+       "alts":
+       [{"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+         "body":
+         {"x": {"idx": 1},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": false,
+          "body":
+          {"x": {"idx": 6},
+           "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+           "type": {"kind": "uint8"},
+           "kind": "vdecl",
+           "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}},
+        {"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+         "body":
+         {"x": {"idx": 5},
+          "kind": "case",
+          "alts":
+          [{"kind": "ctor",
+            "info":
+            {"usize": 0,
+             "ssize": 0,
+             "size": 0,
+             "name": "Bool.false",
+             "cidx": 0},
+            "body":
+            {"x": {"idx": 1},
+             "persistent": false,
+             "n": 1,
+             "kind": "dec",
+             "checkRef": false,
+             "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+           {"kind": "ctor",
+            "info":
+            {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+            "body":
+            {"x": {"idx": 7},
+             "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+             "type": {"kind": "usize"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 8},
+              "value":
+              {"kind": "fap",
+               "fn": "USize.ofNat",
+               "args": [{"kind": "var", "id": {"idx": 4}}]},
+              "type": {"kind": "usize"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 9},
+               "value":
+               {"kind": "fap",
+                "fn":
+                "_private.Init.Data.Array.Basic.0.Array.anyMUnsafe.any._at_.Vec.all.spec_0._redArg",
+                "args":
+                [{"kind": "var", "id": {"idx": 1}},
+                 {"kind": "var", "id": {"idx": 2}},
+                 {"kind": "var", "id": {"idx": 7}},
+                 {"kind": "var", "id": {"idx": 8}}]},
+               "type": {"kind": "uint8"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 9},
+                "kind": "case",
+                "alts":
+                [{"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Bool.false",
+                   "cidx": 0},
+                  "body":
+                  {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}},
+                 {"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Bool.true",
+                   "cidx": 1},
+                  "body":
+                  {"x": {"idx": 10},
+                   "value":
+                   {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+                   "type": {"kind": "uint8"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"kind": "var", "id": {"idx": 10}},
+                    "kind": "ret"}}}]}}}}}]}}]}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.flatten._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "persistent": false,
+    "n": 1,
+    "kind": "inc",
+    "checkRef": true,
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "pap",
+      "fn": "Vec.flatten._redArg._lam_0._boxed",
+      "args":
+      [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.mul",
+       "args":
+       [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 2},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 6},
+        "value":
+        {"kind": "fap",
+         "fn": "Vec.generate._redArg",
+         "args":
+         [{"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 4}}]},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 5},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.iterate.go._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "value":
+     {"kind": "fap",
+      "fn": "Nat.decEq",
+      "args":
+      [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 5}}]},
+     "type": {"kind": "uint8"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 6},
+      "kind": "case",
+      "alts":
+      [{"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+        "body":
+        {"x": {"idx": 4},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 2},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": true,
+          "body":
+          {"x": {"idx": 1},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": true,
+           "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+        "body":
+        {"x": {"idx": 7},
+         "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+         "type": {"kind": "tagged"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"kind": "fap",
+           "fn": "Nat.sub",
+           "args":
+           [{"kind": "var", "id": {"idx": 2}},
+            {"kind": "var", "id": {"idx": 7}}]},
+          "type": {"kind": "tobject"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 2},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": true,
+           "body":
+           {"x": {"idx": 4},
+            "persistent": false,
+            "n": 1,
+            "kind": "inc",
+            "checkRef": true,
+            "body":
+            {"x": {"idx": 9},
+             "value":
+             {"kind": "fap",
+              "fn": "Array.push",
+              "args":
+              [{"kind": "erased"},
+               {"kind": "var", "id": {"idx": 3}},
+               {"kind": "var", "id": {"idx": 4}}]},
+             "type": {"kind": "object"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 1},
+              "persistent": false,
+              "n": 1,
+              "kind": "inc",
+              "checkRef": true,
+              "body":
+              {"x": {"idx": 10},
+               "value":
+               {"x": {"idx": 1},
+                "kind": "ap",
+                "args": [{"kind": "var", "id": {"idx": 4}}]},
+               "type": {"kind": "tobject"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 11},
+                "value":
+                {"kind": "fap",
+                 "fn": "Vec.iterate.go._redArg",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 1}},
+                  {"kind": "var", "id": {"idx": 8}},
+                  {"kind": "var", "id": {"idx": 9}},
+                  {"kind": "var", "id": {"idx": 10}}]},
+                "type": {"kind": "object"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"kind": "var", "id": {"idx": 11}},
+                 "kind": "ret"}}}}}}}}}}]}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value": {"x": {"idx": 3}, "kind": "unbox"},
+    "type": {"kind": "usize"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 7},
+      "value": {"x": {"idx": 4}, "kind": "unbox"},
+      "type": {"kind": "usize"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 8},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Array.Basic.0.Array.foldlMUnsafe.fold._at_.Vec.foldl.spec_0._redArg",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 6}},
+          {"kind": "var", "id": {"idx": 7}},
+          {"kind": "var", "id": {"idx": 5}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 2},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.add!",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.add!._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Vec.set!",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.set!",
+     "args":
+     [{"kind": "erased"},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Vec.smul",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn": "Vec.smul._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}},
+      {"kind": "var", "id": {"idx": 7}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}]}

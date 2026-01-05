@@ -1,0 +1,2855 @@
+{"version": 1,
+ "imports": ["Init", "Keccak"],
+ "format": "ir",
+ "decls":
+ [{"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Shake256.bytesToLanes",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"kind": "fap", "fn": "instInhabitedUInt8", "args": []},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value": {"kind": "fap", "fn": "instInhabitedUInt64", "args": []},
+     "type": {"kind": "uint64"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value":
+       {"kind": "fap", "fn": "Shake256.bytesToLanes._closed_1", "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"value":
+        {"x": {"idx": 7},
+         "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+         "type": {"kind": "tagged"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"kind": "ctor",
+           "info":
+           {"usize": 0,
+            "ssize": 0,
+            "size": 3,
+            "name": "Std.Range.mk",
+            "cidx": 0},
+           "args":
+           [{"kind": "var", "id": {"idx": 4}},
+            {"kind": "var", "id": {"idx": 6}},
+            {"kind": "var", "id": {"idx": 7}}]},
+          "type": {"kind": "object"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 9},
+           "value":
+           {"kind": "fap",
+            "fn":
+            "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0._redArg",
+            "args":
+            [{"kind": "var", "id": {"idx": 2}},
+             {"kind": "var", "id": {"idx": 1}},
+             {"kind": "var", "id": {"idx": 3}},
+             {"kind": "var", "id": {"idx": 8}},
+             {"kind": "var", "id": {"idx": 5}},
+             {"kind": "var", "id": {"idx": 4}}]},
+           "type": {"kind": "object"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 8},
+            "persistent": false,
+            "n": 1,
+            "kind": "dec",
+            "checkRef": false,
+            "body": {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}}}},
+        "params":
+        [{"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+        "kind": "jdecl",
+        "jp": {"idx": 10},
+        "body":
+        {"x": {"idx": 11},
+         "value":
+         {"kind": "fap",
+          "fn": "Array.size",
+          "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+         "type": {"kind": "tagged"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 12},
+          "value": {"value": {"value": "136", "kind": "num"}, "kind": "lit"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 13},
+           "value":
+           {"kind": "fap",
+            "fn": "Nat.decLe",
+            "args":
+            [{"kind": "var", "id": {"idx": 11}},
+             {"kind": "var", "id": {"idx": 12}}]},
+           "type": {"kind": "uint8"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 13},
+            "kind": "case",
+            "alts":
+            [{"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.false",
+               "cidx": 0},
+              "body":
+              {"kind": "jmp",
+               "jp": {"idx": 10},
+               "args": [{"kind": "var", "id": {"idx": 12}}]}},
+             {"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.true",
+               "cidx": 1},
+              "body":
+              {"kind": "jmp",
+               "jp": {"idx": 10},
+               "args": [{"kind": "var", "id": {"idx": 11}}]}}]}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._redArg._boxed_const_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "instInhabitedUInt64", "args": []},
+    "type": {"kind": "uint64"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"x": {"idx": 1}, "type": {"kind": "uint64"}, "kind": "box"},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Shake256.rate",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "136", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 1},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Shake256.hash256",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"value": {"value": "32", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Shake256.shake256",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "usize"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.forIn'Unsafe.loop._at_.Shake256.absorb.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "USize.decLt",
+     "args":
+     [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "kind": "case",
+     "alts":
+     [{"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}},
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+       "body":
+       {"x": {"idx": 6},
+        "value":
+        {"kind": "fap",
+         "fn": "Array.uget",
+         "args":
+         [{"kind": "erased"},
+          {"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "erased"}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value":
+         {"kind": "fap",
+          "fn": "Shake256.xorBytesIntoState",
+          "args":
+          [{"kind": "var", "id": {"idx": 4}},
+           {"kind": "var", "id": {"idx": 6}}]},
+         "type": {"kind": "object"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 6},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": true,
+          "body":
+          {"x": {"idx": 8},
+           "value":
+           {"kind": "fap",
+            "fn": "Keccak.keccakF",
+            "args": [{"kind": "var", "id": {"idx": 7}}]},
+           "type": {"kind": "object"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 9},
+            "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+            "type": {"kind": "usize"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 10},
+             "value":
+             {"kind": "fap",
+              "fn": "USize.add",
+              "args":
+              [{"kind": "var", "id": {"idx": 3}},
+               {"kind": "var", "id": {"idx": 9}}]},
+             "type": {"kind": "usize"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 11},
+              "value":
+              {"kind": "fap",
+               "fn":
+               "_private.Init.Data.Array.Basic.0.Array.forIn'Unsafe.loop._at_.Shake256.absorb.spec_0",
+               "args":
+               [{"kind": "var", "id": {"idx": 1}},
+                {"kind": "var", "id": {"idx": 2}},
+                {"kind": "var", "id": {"idx": 10}},
+                {"kind": "var", "id": {"idx": 8}}]},
+              "type": {"kind": "object"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"kind": "var", "id": {"idx": 11}},
+               "kind": "ret"}}}}}}}}}]}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Shake256.bytesToLanes._closed_0._boxed_const_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint64"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"x": {"idx": 1}, "type": {"kind": "uint64"}, "kind": "box"},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Array.Basic.0.Array.forIn'Unsafe.loop._at_.Shake256.absorb.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value": {"x": {"idx": 2}, "kind": "unbox"},
+    "type": {"kind": "usize"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 6},
+      "value": {"x": {"idx": 3}, "kind": "unbox"},
+      "type": {"kind": "usize"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 3},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 7},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Array.Basic.0.Array.forIn'Unsafe.loop._at_.Shake256.absorb.spec_0",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 6}},
+          {"kind": "var", "id": {"idx": 4}}]},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 1},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false}],
+   "name":
+   "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.squeeze.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.squeeze.spec_0",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Shake256.bytesToLanes._closed_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap", "fn": "Shake256.bytesToLanes._closed_0", "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.mk",
+      "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 8}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 9},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 10},
+     "value": {"x": {"idx": 3}, "kind": "unbox"},
+     "type": {"kind": "uint64"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 11},
+       "value":
+       {"kind": "fap",
+        "fn":
+        "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0",
+        "args":
+        [{"kind": "var", "id": {"idx": 9}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 10}},
+         {"kind": "var", "id": {"idx": 4}},
+         {"kind": "var", "id": {"idx": 5}},
+         {"kind": "var", "id": {"idx": 6}},
+         {"kind": "var", "id": {"idx": 7}},
+         {"kind": "var", "id": {"idx": 8}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 4},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": false,
+        "body":
+        {"x": {"idx": 2},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body":
+         {"x": {"kind": "var", "id": {"idx": 11}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Shake256.lanesToBytes._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.mkEmpty",
+      "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true}],
+   "name": "Shake256.xorBytesIntoState",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"kind": "fap", "fn": "instInhabitedUInt64", "args": []},
+    "type": {"kind": "uint64"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Shake256.bytesToLanes",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value":
+       {"kind": "fap",
+        "fn": "Shake256.xorBytesIntoState._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 7},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0._redArg",
+         "args":
+         [{"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 6}},
+          {"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 5}}]},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 6},
+         "persistent": true,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body":
+         {"x": {"idx": 4},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": false,
+          "body":
+          {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false}],
+   "name":
+   "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.squeeze.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"x": {"idx": 2}, "kind": "proj", "i": 0},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 4},
+      "value": {"x": {"idx": 2}, "kind": "proj", "i": 1},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "persistent": false,
+       "n": 1,
+       "kind": "inc",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 5},
+        "value": {"x": {"idx": 2}, "n": 2, "kind": "reset"},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"value":
+         {"x": {"idx": 7},
+          "value":
+          {"kind": "fap",
+           "fn": "Shake256.lanesToBytes",
+           "args":
+           [{"kind": "var", "id": {"idx": 4}},
+            {"kind": "var", "id": {"idx": 6}}]},
+          "type": {"kind": "object"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 8},
+           "value":
+           {"kind": "fap",
+            "fn": "Array.append._redArg",
+            "args":
+            [{"kind": "var", "id": {"idx": 3}},
+             {"kind": "var", "id": {"idx": 7}}]},
+           "type": {"kind": "object"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 7},
+            "persistent": false,
+            "n": 1,
+            "kind": "dec",
+            "checkRef": false,
+            "body":
+            {"x": {"idx": 9},
+             "value":
+             {"kind": "fap",
+              "fn": "Array.size",
+              "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 8}}]},
+             "type": {"kind": "tagged"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 10},
+              "value":
+              {"kind": "fap",
+               "fn": "Nat.decLt",
+               "args":
+               [{"kind": "var", "id": {"idx": 9}},
+                {"kind": "var", "id": {"idx": 1}}]},
+              "type": {"kind": "uint8"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 10},
+               "kind": "case",
+               "alts":
+               [{"kind": "ctor",
+                 "info":
+                 {"usize": 0,
+                  "ssize": 0,
+                  "size": 0,
+                  "name": "Bool.false",
+                  "cidx": 0},
+                 "body":
+                 {"x": {"idx": 11},
+                  "value":
+                  {"x": {"idx": 5},
+                   "updtHeader": false,
+                   "kind": "reuse",
+                   "info":
+                   {"usize": 0,
+                    "ssize": 0,
+                    "size": 2,
+                    "name": "MProd.mk",
+                    "cidx": 0},
+                   "args":
+                   [{"kind": "var", "id": {"idx": 8}},
+                    {"kind": "var", "id": {"idx": 4}}]},
+                  "type": {"kind": "object"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 12},
+                   "value":
+                   {"kind": "fap",
+                    "fn":
+                    "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.squeeze.spec_0",
+                    "args":
+                    [{"kind": "var", "id": {"idx": 1}},
+                     {"kind": "var", "id": {"idx": 11}}]},
+                   "type": {"kind": "object"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"kind": "var", "id": {"idx": 12}}, "kind": "ret"}}}},
+                {"kind": "ctor",
+                 "info":
+                 {"usize": 0,
+                  "ssize": 0,
+                  "size": 0,
+                  "name": "Bool.true",
+                  "cidx": 1},
+                 "body":
+                 {"x": {"idx": 13},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "Keccak.keccakF",
+                   "args": [{"kind": "var", "id": {"idx": 4}}]},
+                  "type": {"kind": "object"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 14},
+                   "value":
+                   {"x": {"idx": 5},
+                    "updtHeader": false,
+                    "kind": "reuse",
+                    "info":
+                    {"usize": 0,
+                     "ssize": 0,
+                     "size": 2,
+                     "name": "MProd.mk",
+                     "cidx": 0},
+                    "args":
+                    [{"kind": "var", "id": {"idx": 8}},
+                     {"kind": "var", "id": {"idx": 13}}]},
+                   "type": {"kind": "object"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 15},
+                    "value":
+                    {"kind": "fap",
+                     "fn":
+                     "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.squeeze.spec_0",
+                     "args":
+                     [{"kind": "var", "id": {"idx": 1}},
+                      {"kind": "var", "id": {"idx": 14}}]},
+                    "type": {"kind": "object"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"kind": "var", "id": {"idx": 15}},
+                     "kind": "ret"}}}}}]}}}}}},
+         "params":
+         [{"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+         "kind": "jdecl",
+         "jp": {"idx": 16},
+         "body":
+         {"x": {"idx": 17},
+          "value":
+          {"kind": "fap",
+           "fn": "Array.size",
+           "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 3}}]},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 18},
+           "value":
+           {"kind": "fap",
+            "fn": "Nat.decLt",
+            "args":
+            [{"kind": "var", "id": {"idx": 17}},
+             {"kind": "var", "id": {"idx": 1}}]},
+           "type": {"kind": "uint8"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 18},
+            "kind": "case",
+            "alts":
+            [{"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.false",
+               "cidx": 0},
+              "body":
+              {"x": {"idx": 5},
+               "persistent": false,
+               "n": 1,
+               "kind": "dec",
+               "checkRef": true,
+               "body":
+               {"x": {"idx": 19},
+                "value":
+                {"kind": "ctor",
+                 "info":
+                 {"usize": 0,
+                  "ssize": 0,
+                  "size": 2,
+                  "name": "MProd.mk",
+                  "cidx": 0},
+                 "args":
+                 [{"kind": "var", "id": {"idx": 3}},
+                  {"kind": "var", "id": {"idx": 4}}]},
+                "type": {"kind": "object"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"kind": "var", "id": {"idx": 19}}, "kind": "ret"}}}},
+             {"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.true",
+               "cidx": 1},
+              "body":
+              {"x": {"idx": 20},
+               "value":
+               {"value": {"value": "136", "kind": "num"}, "kind": "lit"},
+               "type": {"kind": "tagged"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 21},
+                "value":
+                {"kind": "fap",
+                 "fn": "Nat.sub",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 1}},
+                  {"kind": "var", "id": {"idx": 17}}]},
+                "type": {"kind": "tobject"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 22},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "Nat.decLe",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 20}},
+                   {"kind": "var", "id": {"idx": 21}}]},
+                 "type": {"kind": "uint8"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 22},
+                  "kind": "case",
+                  "alts":
+                  [{"kind": "ctor",
+                    "info":
+                    {"usize": 0,
+                     "ssize": 0,
+                     "size": 0,
+                     "name": "Bool.false",
+                     "cidx": 0},
+                    "body":
+                    {"kind": "jmp",
+                     "jp": {"idx": 16},
+                     "args": [{"kind": "var", "id": {"idx": 21}}]}},
+                   {"kind": "ctor",
+                    "info":
+                    {"usize": 0,
+                     "ssize": 0,
+                     "size": 0,
+                     "name": "Bool.true",
+                     "cidx": 1},
+                    "body":
+                    {"x": {"idx": 21},
+                     "persistent": false,
+                     "n": 1,
+                     "kind": "dec",
+                     "checkRef": true,
+                     "body":
+                     {"kind": "jmp",
+                      "jp": {"idx": 16},
+                      "args":
+                      [{"kind": "var", "id": {"idx": 20}}]}}}]}}}}}]}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Shake256.padMessage._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.mkEmpty",
+      "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint64"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "erased"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Shake256.lanesToBytes._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Shake256.lanesToBytes",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint8"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "uint64"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value": {"x": {"idx": 4}, "kind": "proj", "i": 1},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 8},
+     "value": {"x": {"idx": 4}, "kind": "proj", "i": 2},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 9},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.decLt",
+       "args":
+       [{"kind": "var", "id": {"idx": 6}}, {"kind": "var", "id": {"idx": 7}}]},
+      "type": {"kind": "uint8"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 9},
+       "kind": "case",
+       "alts":
+       [{"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+         "body":
+         {"x": {"idx": 6},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": true,
+          "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+        {"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+         "body":
+         {"x": {"idx": 10},
+          "value": {"value": {"value": "8", "kind": "num"}, "kind": "lit"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 11},
+           "value": {"value": {"value": "3", "kind": "num"}, "kind": "lit"},
+           "type": {"kind": "tagged"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 12},
+            "value":
+            {"kind": "fap",
+             "fn": "Nat.shiftRight",
+             "args":
+             [{"kind": "var", "id": {"idx": 6}},
+              {"kind": "var", "id": {"idx": 11}}]},
+            "type": {"kind": "tobject"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 13},
+             "value":
+             {"kind": "fap",
+              "fn": "Nat.mod",
+              "args":
+              [{"kind": "var", "id": {"idx": 6}},
+               {"kind": "var", "id": {"idx": 10}}]},
+             "type": {"kind": "tobject"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 14},
+              "value":
+              {"x": {"idx": 1}, "type": {"kind": "uint8"}, "kind": "box"},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 15},
+               "value":
+               {"kind": "fap",
+                "fn": "Array.get!InternalBorrowed",
+                "args":
+                [{"kind": "erased"},
+                 {"kind": "var", "id": {"idx": 14}},
+                 {"kind": "var", "id": {"idx": 2}},
+                 {"kind": "var", "id": {"idx": 6}}]},
+               "type": {"kind": "tobject"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 16},
+                "value": {"x": {"idx": 15}, "kind": "unbox"},
+                "type": {"kind": "uint8"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 17},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "UInt8.toUInt64",
+                  "args": [{"kind": "var", "id": {"idx": 16}}]},
+                 "type": {"kind": "uint64"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 18},
+                  "value":
+                  {"x": {"idx": 3}, "type": {"kind": "uint64"}, "kind": "box"},
+                  "type": {"kind": "tobject"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 19},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "Array.get!InternalBorrowed",
+                    "args":
+                    [{"kind": "erased"},
+                     {"kind": "var", "id": {"idx": 18}},
+                     {"kind": "var", "id": {"idx": 5}},
+                     {"kind": "var", "id": {"idx": 12}}]},
+                   "type": {"kind": "tobject"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 20},
+                    "value":
+                    {"kind": "fap",
+                     "fn": "Nat.mul",
+                     "args":
+                     [{"kind": "var", "id": {"idx": 10}},
+                      {"kind": "var", "id": {"idx": 13}}]},
+                    "type": {"kind": "tobject"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 13},
+                     "persistent": false,
+                     "n": 1,
+                     "kind": "dec",
+                     "checkRef": true,
+                     "body":
+                     {"x": {"idx": 21},
+                      "value":
+                      {"kind": "fap",
+                       "fn": "UInt64.ofNat",
+                       "args": [{"kind": "var", "id": {"idx": 20}}]},
+                      "type": {"kind": "uint64"},
+                      "kind": "vdecl",
+                      "body":
+                      {"x": {"idx": 20},
+                       "persistent": false,
+                       "n": 1,
+                       "kind": "dec",
+                       "checkRef": true,
+                       "body":
+                       {"x": {"idx": 22},
+                        "value":
+                        {"kind": "fap",
+                         "fn": "UInt64.shiftLeft",
+                         "args":
+                         [{"kind": "var", "id": {"idx": 17}},
+                          {"kind": "var", "id": {"idx": 21}}]},
+                        "type": {"kind": "uint64"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 23},
+                         "value": {"x": {"idx": 19}, "kind": "unbox"},
+                         "type": {"kind": "uint64"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 24},
+                          "value":
+                          {"kind": "fap",
+                           "fn": "UInt64.lor",
+                           "args":
+                           [{"kind": "var", "id": {"idx": 23}},
+                            {"kind": "var", "id": {"idx": 22}}]},
+                          "type": {"kind": "uint64"},
+                          "kind": "vdecl",
+                          "body":
+                          {"x": {"idx": 25},
+                           "value":
+                           {"x": {"idx": 24},
+                            "type": {"kind": "uint64"},
+                            "kind": "box"},
+                           "type": {"kind": "tobject"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"idx": 26},
+                            "value":
+                            {"kind": "fap",
+                             "fn": "Array.set!",
+                             "args":
+                             [{"kind": "erased"},
+                              {"kind": "var", "id": {"idx": 5}},
+                              {"kind": "var", "id": {"idx": 12}},
+                              {"kind": "var", "id": {"idx": 25}}]},
+                            "type": {"kind": "object"},
+                            "kind": "vdecl",
+                            "body":
+                            {"x": {"idx": 12},
+                             "persistent": false,
+                             "n": 1,
+                             "kind": "dec",
+                             "checkRef": true,
+                             "body":
+                             {"x": {"idx": 27},
+                              "value":
+                              {"kind": "fap",
+                               "fn": "Nat.add",
+                               "args":
+                               [{"kind": "var", "id": {"idx": 6}},
+                                {"kind": "var", "id": {"idx": 8}}]},
+                              "type": {"kind": "tobject"},
+                              "kind": "vdecl",
+                              "body":
+                              {"x": {"idx": 6},
+                               "persistent": false,
+                               "n": 1,
+                               "kind": "dec",
+                               "checkRef": true,
+                               "body":
+                               {"x": {"idx": 28},
+                                "value":
+                                {"kind": "fap",
+                                 "fn":
+                                 "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0._redArg",
+                                 "args":
+                                 [{"kind": "var", "id": {"idx": 1}},
+                                  {"kind": "var", "id": {"idx": 2}},
+                                  {"kind": "var", "id": {"idx": 3}},
+                                  {"kind": "var", "id": {"idx": 4}},
+                                  {"kind": "var", "id": {"idx": 26}},
+                                  {"kind": "var", "id": {"idx": 27}}]},
+                                "type": {"kind": "object"},
+                                "kind": "vdecl",
+                                "body":
+                                {"x": {"kind": "var", "id": {"idx": 28}},
+                                 "kind": "ret"}}}}}}}}}}}}}}}}}}}}}}}}}]}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Shake256.squeeze",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap", "fn": "Shake256.lanesToBytes._closed_0", "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 2, "name": "MProd.mk", "cidx": 0},
+       "args":
+       [{"kind": "var", "id": {"idx": 4}}, {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value":
+       {"kind": "fap",
+        "fn":
+        "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.squeeze.spec_0",
+        "args":
+        [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 5}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 7},
+        "value": {"x": {"idx": 6}, "kind": "proj", "i": 0},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "persistent": false,
+         "n": 1,
+         "kind": "inc",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 6},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": false,
+          "body":
+          {"x": {"idx": 8},
+           "value":
+           {"kind": "fap",
+            "fn": "Array.extract._redArg",
+            "args":
+            [{"kind": "var", "id": {"idx": 7}},
+             {"kind": "var", "id": {"idx": 3}},
+             {"kind": "var", "id": {"idx": 2}}]},
+           "type": {"kind": "object"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 7},
+            "persistent": false,
+            "n": 1,
+            "kind": "dec",
+            "checkRef": true,
+            "body":
+            {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false}],
+   "name":
+   "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.padMessage.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "isShared"},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "kind": "case",
+     "alts":
+     [{"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+       "body":
+       {"x": {"idx": 3},
+        "value": {"x": {"idx": 1}, "kind": "proj", "i": 0},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 4},
+         "value": {"x": {"idx": 1}, "kind": "proj", "i": 1},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 5},
+          "value": {"value": {"value": "136", "kind": "num"}, "kind": "lit"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 6},
+           "value":
+           {"kind": "fap",
+            "fn": "Array.size",
+            "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 4}}]},
+           "type": {"kind": "tagged"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 7},
+            "value":
+            {"kind": "fap",
+             "fn": "Nat.decLe",
+             "args":
+             [{"kind": "var", "id": {"idx": 5}},
+              {"kind": "var", "id": {"idx": 6}}]},
+            "type": {"kind": "uint8"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 7},
+             "kind": "case",
+             "alts":
+             [{"kind": "ctor",
+               "info":
+               {"usize": 0,
+                "ssize": 0,
+                "size": 0,
+                "name": "Bool.false",
+                "cidx": 0},
+               "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}},
+              {"kind": "ctor",
+               "info":
+               {"usize": 0,
+                "ssize": 0,
+                "size": 0,
+                "name": "Bool.true",
+                "cidx": 1},
+               "body":
+               {"x": {"idx": 8},
+                "value":
+                {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+                "type": {"kind": "tagged"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 9},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "Array.extract._redArg",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 4}},
+                   {"kind": "var", "id": {"idx": 8}},
+                   {"kind": "var", "id": {"idx": 5}}]},
+                 "type": {"kind": "object"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 10},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "Array.push",
+                   "args":
+                   [{"kind": "erased"},
+                    {"kind": "var", "id": {"idx": 3}},
+                    {"kind": "var", "id": {"idx": 9}}]},
+                  "type": {"kind": "object"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 11},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "Array.extract._redArg",
+                    "args":
+                    [{"kind": "var", "id": {"idx": 4}},
+                     {"kind": "var", "id": {"idx": 5}},
+                     {"kind": "var", "id": {"idx": 6}}]},
+                   "type": {"kind": "object"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 4},
+                    "persistent": false,
+                    "n": 1,
+                    "kind": "dec",
+                    "checkRef": true,
+                    "body":
+                    {"y": {"kind": "var", "id": {"idx": 11}},
+                     "x": {"idx": 1},
+                     "kind": "set",
+                     "i": 1,
+                     "body":
+                     {"y": {"kind": "var", "id": {"idx": 10}},
+                      "x": {"idx": 1},
+                      "kind": "set",
+                      "i": 0,
+                      "body":
+                      {"x": {"idx": 12},
+                       "value":
+                       {"kind": "fap",
+                        "fn":
+                        "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.padMessage.spec_0",
+                        "args": [{"kind": "var", "id": {"idx": 1}}]},
+                       "type": {"kind": "object"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"kind": "var", "id": {"idx": 12}},
+                        "kind": "ret"}}}}}}}}}}]}}}}}}},
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+       "body":
+       {"x": {"idx": 13},
+        "value": {"x": {"idx": 1}, "kind": "proj", "i": 0},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 14},
+         "value": {"x": {"idx": 1}, "kind": "proj", "i": 1},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 14},
+          "persistent": false,
+          "n": 1,
+          "kind": "inc",
+          "checkRef": true,
+          "body":
+          {"x": {"idx": 13},
+           "persistent": false,
+           "n": 1,
+           "kind": "inc",
+           "checkRef": true,
+           "body":
+           {"x": {"idx": 1},
+            "persistent": false,
+            "n": 1,
+            "kind": "dec",
+            "checkRef": true,
+            "body":
+            {"x": {"idx": 15},
+             "value": {"value": {"value": "136", "kind": "num"}, "kind": "lit"},
+             "type": {"kind": "tagged"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 16},
+              "value":
+              {"kind": "fap",
+               "fn": "Array.size",
+               "args":
+               [{"kind": "erased"}, {"kind": "var", "id": {"idx": 14}}]},
+              "type": {"kind": "tagged"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 17},
+               "value":
+               {"kind": "fap",
+                "fn": "Nat.decLe",
+                "args":
+                [{"kind": "var", "id": {"idx": 15}},
+                 {"kind": "var", "id": {"idx": 16}}]},
+               "type": {"kind": "uint8"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 17},
+                "kind": "case",
+                "alts":
+                [{"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Bool.false",
+                   "cidx": 0},
+                  "body":
+                  {"x": {"idx": 18},
+                   "value":
+                   {"kind": "ctor",
+                    "info":
+                    {"usize": 0,
+                     "ssize": 0,
+                     "size": 2,
+                     "name": "MProd.mk",
+                     "cidx": 0},
+                    "args":
+                    [{"kind": "var", "id": {"idx": 13}},
+                     {"kind": "var", "id": {"idx": 14}}]},
+                   "type": {"kind": "object"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"kind": "var", "id": {"idx": 18}}, "kind": "ret"}}},
+                 {"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Bool.true",
+                   "cidx": 1},
+                  "body":
+                  {"x": {"idx": 19},
+                   "value":
+                   {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+                   "type": {"kind": "tagged"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 20},
+                    "value":
+                    {"kind": "fap",
+                     "fn": "Array.extract._redArg",
+                     "args":
+                     [{"kind": "var", "id": {"idx": 14}},
+                      {"kind": "var", "id": {"idx": 19}},
+                      {"kind": "var", "id": {"idx": 15}}]},
+                    "type": {"kind": "object"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 21},
+                     "value":
+                     {"kind": "fap",
+                      "fn": "Array.push",
+                      "args":
+                      [{"kind": "erased"},
+                       {"kind": "var", "id": {"idx": 13}},
+                       {"kind": "var", "id": {"idx": 20}}]},
+                     "type": {"kind": "object"},
+                     "kind": "vdecl",
+                     "body":
+                     {"x": {"idx": 22},
+                      "value":
+                      {"kind": "fap",
+                       "fn": "Array.extract._redArg",
+                       "args":
+                       [{"kind": "var", "id": {"idx": 14}},
+                        {"kind": "var", "id": {"idx": 15}},
+                        {"kind": "var", "id": {"idx": 16}}]},
+                      "type": {"kind": "object"},
+                      "kind": "vdecl",
+                      "body":
+                      {"x": {"idx": 14},
+                       "persistent": false,
+                       "n": 1,
+                       "kind": "dec",
+                       "checkRef": true,
+                       "body":
+                       {"x": {"idx": 23},
+                        "value":
+                        {"kind": "ctor",
+                         "info":
+                         {"usize": 0,
+                          "ssize": 0,
+                          "size": 2,
+                          "name": "MProd.mk",
+                          "cidx": 0},
+                         "args":
+                         [{"kind": "var", "id": {"idx": 21}},
+                          {"kind": "var", "id": {"idx": 22}}]},
+                        "type": {"kind": "object"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 24},
+                         "value":
+                         {"kind": "fap",
+                          "fn":
+                          "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.padMessage.spec_0",
+                          "args": [{"kind": "var", "id": {"idx": 23}}]},
+                         "type": {"kind": "object"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"kind": "var", "id": {"idx": 24}},
+                          "kind": "ret"}}}}}}}}}]}}}}}}}}}}]}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body":
+     {"x": {"idx": 1},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 8},
+     "value": {"x": {"idx": 3}, "kind": "unbox"},
+     "type": {"kind": "uint64"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 9},
+       "value":
+       {"kind": "fap",
+        "fn":
+        "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0._redArg",
+        "args":
+        [{"kind": "var", "id": {"idx": 7}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 8}},
+         {"kind": "var", "id": {"idx": 4}},
+         {"kind": "var", "id": {"idx": 5}},
+         {"kind": "var", "id": {"idx": 6}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 4},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": false,
+        "body":
+        {"x": {"idx": 2},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body": {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "erased"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint8"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "uint64"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 8}, "type": {"kind": "erased"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 9},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.bytesToLanes.spec_0._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Shake256.bytesToLanes._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "Shake256.bytesToLanes",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint64"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value": {"x": {"idx": 3}, "kind": "proj", "i": 1},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 7},
+     "value": {"x": {"idx": 3}, "kind": "proj", "i": 2},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 8},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.decLt",
+       "args":
+       [{"kind": "var", "id": {"idx": 5}}, {"kind": "var", "id": {"idx": 6}}]},
+      "type": {"kind": "uint8"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 8},
+       "kind": "case",
+       "alts":
+       [{"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+         "body":
+         {"x": {"idx": 5},
+          "persistent": false,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": true,
+          "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}},
+        {"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+         "body":
+         {"x": {"idx": 9},
+          "value": {"value": {"value": "5", "kind": "num"}, "kind": "lit"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 10},
+           "value":
+           {"kind": "fap",
+            "fn": "Nat.mod",
+            "args":
+            [{"kind": "var", "id": {"idx": 5}},
+             {"kind": "var", "id": {"idx": 9}}]},
+           "type": {"kind": "tobject"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 11},
+            "value":
+            {"kind": "fap",
+             "fn": "Nat.div",
+             "args":
+             [{"kind": "var", "id": {"idx": 5}},
+              {"kind": "var", "id": {"idx": 9}}]},
+            "type": {"kind": "tobject"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 12},
+             "value":
+             {"kind": "fap",
+              "fn": "KeccakState.get",
+              "args":
+              [{"kind": "var", "id": {"idx": 4}},
+               {"kind": "var", "id": {"idx": 10}},
+               {"kind": "var", "id": {"idx": 11}}]},
+             "type": {"kind": "uint64"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 13},
+              "value":
+              {"x": {"idx": 1}, "type": {"kind": "uint64"}, "kind": "box"},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 14},
+               "value":
+               {"kind": "fap",
+                "fn": "Array.get!InternalBorrowed",
+                "args":
+                [{"kind": "erased"},
+                 {"kind": "var", "id": {"idx": 13}},
+                 {"kind": "var", "id": {"idx": 2}},
+                 {"kind": "var", "id": {"idx": 5}}]},
+               "type": {"kind": "tobject"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 15},
+                "value": {"x": {"idx": 14}, "kind": "unbox"},
+                "type": {"kind": "uint64"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 16},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "UInt64.xor",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 12}},
+                   {"kind": "var", "id": {"idx": 15}}]},
+                 "type": {"kind": "uint64"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 17},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "KeccakState.set",
+                   "args":
+                   [{"kind": "var", "id": {"idx": 4}},
+                    {"kind": "var", "id": {"idx": 10}},
+                    {"kind": "var", "id": {"idx": 11}},
+                    {"kind": "var", "id": {"idx": 16}}]},
+                  "type": {"kind": "object"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 11},
+                   "persistent": false,
+                   "n": 1,
+                   "kind": "dec",
+                   "checkRef": true,
+                   "body":
+                   {"x": {"idx": 10},
+                    "persistent": false,
+                    "n": 1,
+                    "kind": "dec",
+                    "checkRef": true,
+                    "body":
+                    {"x": {"idx": 18},
+                     "value":
+                     {"kind": "fap",
+                      "fn": "Nat.add",
+                      "args":
+                      [{"kind": "var", "id": {"idx": 5}},
+                       {"kind": "var", "id": {"idx": 7}}]},
+                     "type": {"kind": "tobject"},
+                     "kind": "vdecl",
+                     "body":
+                     {"x": {"idx": 5},
+                      "persistent": false,
+                      "n": 1,
+                      "kind": "dec",
+                      "checkRef": true,
+                      "body":
+                      {"x": {"idx": 19},
+                       "value":
+                       {"kind": "fap",
+                        "fn":
+                        "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0._redArg",
+                        "args":
+                        [{"kind": "var", "id": {"idx": 1}},
+                         {"kind": "var", "id": {"idx": 2}},
+                         {"kind": "var", "id": {"idx": 3}},
+                         {"kind": "var", "id": {"idx": 17}},
+                         {"kind": "var", "id": {"idx": 18}}]},
+                       "type": {"kind": "object"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"kind": "var", "id": {"idx": 19}},
+                        "kind": "ret"}}}}}}}}}}}}}}}}]}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false}],
+   "name":
+   "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.padMessage.spec_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "Array.size",
+     "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value": {"value": {"value": "135", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.decLt",
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+      "type": {"kind": "uint8"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "kind": "case",
+       "alts":
+       [{"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+         "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}},
+        {"kind": "ctor",
+         "info":
+         {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+         "body":
+         {"x": {"idx": 5},
+          "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+          "type": {"kind": "uint8"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 6},
+           "value": {"x": {"idx": 5}, "type": {"kind": "uint8"}, "kind": "box"},
+           "type": {"kind": "tobject"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 7},
+            "value":
+            {"kind": "fap",
+             "fn": "Array.push",
+             "args":
+             [{"kind": "erased"},
+              {"kind": "var", "id": {"idx": 1}},
+              {"kind": "var", "id": {"idx": 6}}]},
+            "type": {"kind": "object"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 8},
+             "value":
+             {"kind": "fap",
+              "fn":
+              "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.padMessage.spec_1",
+              "args": [{"kind": "var", "id": {"idx": 7}}]},
+             "type": {"kind": "object"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"kind": "var", "id": {"idx": 8}}, "kind": "ret"}}}}}}]}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Shake256.xorBytesIntoState._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"value": {"value": "25", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 3, "name": "Std.Range.mk", "cidx": 0},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Shake256.bytesToLanes._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "25", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Shake256.bytesToLanes._closed_0._boxed_const_1",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "List.replicateTR._redArg",
+       "args":
+       [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 8},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint64"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 9},
+      "value":
+      {"kind": "fap",
+       "fn":
+       "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0",
+       "args":
+       [{"kind": "var", "id": {"idx": 8}},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 3}},
+        {"kind": "var", "id": {"idx": 4}},
+        {"kind": "var", "id": {"idx": 5}},
+        {"kind": "var", "id": {"idx": 6}},
+        {"kind": "var", "id": {"idx": 7}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 3},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": false,
+       "body":
+       {"x": {"idx": 2},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": false,
+        "body": {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Shake256.lanesToBytes",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap", "fn": "Shake256.lanesToBytes._closed_0", "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 3, "name": "Std.Range.mk", "cidx": 0},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 5}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 7},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._redArg",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 6}},
+          {"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}}]},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 6},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Shake256.shake256",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Shake256.absorb",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Shake256.squeeze",
+      "args":
+      [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Shake256.xorBytesIntoState._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Shake256.xorBytesIntoState",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": false,
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 6},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint64"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 7},
+      "value":
+      {"kind": "fap",
+       "fn":
+       "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.xorBytesIntoState.spec_0._redArg",
+       "args":
+       [{"kind": "var", "id": {"idx": 6}},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 3}},
+        {"kind": "var", "id": {"idx": 4}},
+        {"kind": "var", "id": {"idx": 5}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 3},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": false,
+       "body":
+       {"x": {"idx": 2},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": false,
+        "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Shake256.absorb",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "Shake256.padMessage",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value": {"kind": "fap", "fn": "KeccakState.empty", "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.usize",
+       "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 2}}]},
+      "type": {"kind": "usize"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+       "type": {"kind": "usize"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "value":
+        {"kind": "fap",
+         "fn":
+         "_private.Init.Data.Array.Basic.0.Array.forIn'Unsafe.loop._at_.Shake256.absorb.spec_0",
+         "args":
+         [{"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 3}}]},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 2},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "Shake256.padMessage",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"kind": "fap", "fn": "Shake256.padMessage._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 2, "name": "MProd.mk", "cidx": 0},
+      "args":
+      [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn":
+       "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.padMessage.spec_0",
+       "args": [{"kind": "var", "id": {"idx": 3}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value": {"x": {"idx": 4}, "kind": "proj", "i": 0},
+       "type": {"kind": "tobject"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "persistent": false,
+        "n": 1,
+        "kind": "inc",
+        "checkRef": true,
+        "body":
+        {"x": {"idx": 6},
+         "value": {"x": {"idx": 4}, "kind": "proj", "i": 1},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 6},
+          "persistent": false,
+          "n": 1,
+          "kind": "inc",
+          "checkRef": true,
+          "body":
+          {"x": {"idx": 4},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": false,
+           "body":
+           {"x": {"idx": 7},
+            "value": {"value": {"value": "31", "kind": "num"}, "kind": "lit"},
+            "type": {"kind": "uint8"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 8},
+             "value":
+             {"x": {"idx": 7}, "type": {"kind": "uint8"}, "kind": "box"},
+             "type": {"kind": "tobject"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 9},
+              "value":
+              {"kind": "fap",
+               "fn": "Array.push",
+               "args":
+               [{"kind": "erased"},
+                {"kind": "var", "id": {"idx": 6}},
+                {"kind": "var", "id": {"idx": 8}}]},
+              "type": {"kind": "object"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 10},
+               "value":
+               {"kind": "fap",
+                "fn":
+                "_private.Init.While.0.Lean.Loop.forIn.loop._at_.Shake256.padMessage.spec_1",
+                "args": [{"kind": "var", "id": {"idx": 9}}]},
+               "type": {"kind": "object"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 11},
+                "value":
+                {"kind": "fap",
+                 "fn": "Array.size",
+                 "args":
+                 [{"kind": "erased"}, {"kind": "var", "id": {"idx": 10}}]},
+                "type": {"kind": "tagged"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 12},
+                 "value":
+                 {"value": {"value": "136", "kind": "num"}, "kind": "lit"},
+                 "type": {"kind": "tagged"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 13},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "Nat.decLt",
+                   "args":
+                   [{"kind": "var", "id": {"idx": 11}},
+                    {"kind": "var", "id": {"idx": 12}}]},
+                  "type": {"kind": "uint8"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 13},
+                   "kind": "case",
+                   "alts":
+                   [{"kind": "ctor",
+                     "info":
+                     {"usize": 0,
+                      "ssize": 0,
+                      "size": 0,
+                      "name": "Bool.false",
+                      "cidx": 0},
+                     "body":
+                     {"x": {"idx": 14},
+                      "value":
+                      {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+                      "type": {"kind": "tagged"},
+                      "kind": "vdecl",
+                      "body":
+                      {"x": {"idx": 15},
+                       "value":
+                       {"kind": "fap",
+                        "fn": "Nat.sub",
+                        "args":
+                        [{"kind": "var", "id": {"idx": 11}},
+                         {"kind": "var", "id": {"idx": 14}}]},
+                       "type": {"kind": "tobject"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"idx": 16},
+                        "value":
+                        {"kind": "fap", "fn": "instInhabitedUInt8", "args": []},
+                        "type": {"kind": "uint8"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 17},
+                         "value":
+                         {"x": {"idx": 16},
+                          "type": {"kind": "uint8"},
+                          "kind": "box"},
+                         "type": {"kind": "tobject"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 18},
+                          "value":
+                          {"kind": "fap",
+                           "fn": "Array.get!Internal",
+                           "args":
+                           [{"kind": "erased"},
+                            {"kind": "var", "id": {"idx": 17}},
+                            {"kind": "var", "id": {"idx": 10}},
+                            {"kind": "var", "id": {"idx": 15}}]},
+                          "type": {"kind": "tobject"},
+                          "kind": "vdecl",
+                          "body":
+                          {"x": {"idx": 19},
+                           "value":
+                           {"value": {"value": "128", "kind": "num"},
+                            "kind": "lit"},
+                           "type": {"kind": "uint8"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"idx": 20},
+                            "value": {"x": {"idx": 18}, "kind": "unbox"},
+                            "type": {"kind": "uint8"},
+                            "kind": "vdecl",
+                            "body":
+                            {"x": {"idx": 18},
+                             "persistent": false,
+                             "n": 1,
+                             "kind": "dec",
+                             "checkRef": true,
+                             "body":
+                             {"x": {"idx": 21},
+                              "value":
+                              {"kind": "fap",
+                               "fn": "UInt8.lor",
+                               "args":
+                               [{"kind": "var", "id": {"idx": 20}},
+                                {"kind": "var", "id": {"idx": 19}}]},
+                              "type": {"kind": "uint8"},
+                              "kind": "vdecl",
+                              "body":
+                              {"x": {"idx": 22},
+                               "value":
+                               {"x": {"idx": 21},
+                                "type": {"kind": "uint8"},
+                                "kind": "box"},
+                               "type": {"kind": "tobject"},
+                               "kind": "vdecl",
+                               "body":
+                               {"x": {"idx": 23},
+                                "value":
+                                {"kind": "fap",
+                                 "fn": "Array.set!",
+                                 "args":
+                                 [{"kind": "erased"},
+                                  {"kind": "var", "id": {"idx": 10}},
+                                  {"kind": "var", "id": {"idx": 15}},
+                                  {"kind": "var", "id": {"idx": 22}}]},
+                                "type": {"kind": "object"},
+                                "kind": "vdecl",
+                                "body":
+                                {"x": {"idx": 15},
+                                 "persistent": false,
+                                 "n": 1,
+                                 "kind": "dec",
+                                 "checkRef": true,
+                                 "body":
+                                 {"x": {"idx": 24},
+                                  "value":
+                                  {"kind": "fap",
+                                   "fn": "Array.push",
+                                   "args":
+                                   [{"kind": "erased"},
+                                    {"kind": "var", "id": {"idx": 5}},
+                                    {"kind": "var", "id": {"idx": 23}}]},
+                                  "type": {"kind": "object"},
+                                  "kind": "vdecl",
+                                  "body":
+                                  {"x": {"kind": "var", "id": {"idx": 24}},
+                                   "kind": "ret"}}}}}}}}}}}}}}},
+                    {"kind": "ctor",
+                     "info":
+                     {"usize": 0,
+                      "ssize": 0,
+                      "size": 0,
+                      "name": "Bool.true",
+                      "cidx": 1},
+                     "body":
+                     {"x": {"idx": 25},
+                      "value":
+                      {"value": {"value": "128", "kind": "num"}, "kind": "lit"},
+                      "type": {"kind": "uint8"},
+                      "kind": "vdecl",
+                      "body":
+                      {"x": {"idx": 26},
+                       "value":
+                       {"x": {"idx": 25},
+                        "type": {"kind": "uint8"},
+                        "kind": "box"},
+                       "type": {"kind": "tobject"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"idx": 27},
+                        "value":
+                        {"kind": "fap",
+                         "fn": "Array.push",
+                         "args":
+                         [{"kind": "erased"},
+                          {"kind": "var", "id": {"idx": 10}},
+                          {"kind": "var", "id": {"idx": 26}}]},
+                        "type": {"kind": "object"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 28},
+                         "value":
+                         {"kind": "fap",
+                          "fn": "Array.push",
+                          "args":
+                          [{"kind": "erased"},
+                           {"kind": "var", "id": {"idx": 5}},
+                           {"kind": "var", "id": {"idx": 27}}]},
+                         "type": {"kind": "object"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"kind": "var", "id": {"idx": 28}},
+                          "kind": "ret"}}}}}}]}}}}}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value": {"x": {"idx": 2}, "kind": "proj", "i": 1},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 6},
+     "value": {"x": {"idx": 2}, "kind": "proj", "i": 2},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"value":
+      {"x": {"idx": 8},
+       "value":
+       {"kind": "fap",
+        "fn": "Nat.add",
+        "args":
+        [{"kind": "var", "id": {"idx": 4}}, {"kind": "var", "id": {"idx": 6}}]},
+       "type": {"kind": "tobject"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 4},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": true,
+        "body":
+        {"x": {"idx": 9},
+         "value":
+         {"kind": "fap",
+          "fn":
+          "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._redArg",
+          "args":
+          [{"kind": "var", "id": {"idx": 1}},
+           {"kind": "var", "id": {"idx": 2}},
+           {"kind": "var", "id": {"idx": 7}},
+           {"kind": "var", "id": {"idx": 8}}]},
+         "type": {"kind": "object"},
+         "kind": "vdecl",
+         "body": {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}}},
+      "params":
+      [{"x": {"idx": 7}, "type": {"kind": "object"}, "borrow": false}],
+      "kind": "jdecl",
+      "jp": {"idx": 10},
+      "body":
+      {"x": {"idx": 11},
+       "value":
+       {"kind": "fap",
+        "fn": "Nat.decLt",
+        "args":
+        [{"kind": "var", "id": {"idx": 4}}, {"kind": "var", "id": {"idx": 5}}]},
+       "type": {"kind": "uint8"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 11},
+        "kind": "case",
+        "alts":
+        [{"kind": "ctor",
+          "info":
+          {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+          "body":
+          {"x": {"idx": 4},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": true,
+           "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+         {"kind": "ctor",
+          "info":
+          {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+          "body":
+          {"x": {"idx": 12},
+           "value": {"value": {"value": "3", "kind": "num"}, "kind": "lit"},
+           "type": {"kind": "tagged"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 13},
+            "value":
+            {"kind": "fap",
+             "fn": "Nat.shiftRight",
+             "args":
+             [{"kind": "var", "id": {"idx": 4}},
+              {"kind": "var", "id": {"idx": 12}}]},
+            "type": {"kind": "tobject"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 14},
+             "value":
+             {"kind": "fap",
+              "fn": "Array.size",
+              "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+             "type": {"kind": "tagged"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 15},
+              "value":
+              {"kind": "fap",
+               "fn": "Nat.decLt",
+               "args":
+               [{"kind": "var", "id": {"idx": 13}},
+                {"kind": "var", "id": {"idx": 14}}]},
+              "type": {"kind": "uint8"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 15},
+               "kind": "case",
+               "alts":
+               [{"kind": "ctor",
+                 "info":
+                 {"usize": 0,
+                  "ssize": 0,
+                  "size": 0,
+                  "name": "Bool.false",
+                  "cidx": 0},
+                 "body":
+                 {"x": {"idx": 13},
+                  "persistent": false,
+                  "n": 1,
+                  "kind": "dec",
+                  "checkRef": true,
+                  "body":
+                  {"x": {"idx": 16},
+                   "value":
+                   {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+                   "type": {"kind": "uint8"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 17},
+                    "value":
+                    {"x": {"idx": 16},
+                     "type": {"kind": "uint8"},
+                     "kind": "box"},
+                    "type": {"kind": "tobject"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 18},
+                     "value":
+                     {"kind": "fap",
+                      "fn": "Array.push",
+                      "args":
+                      [{"kind": "erased"},
+                       {"kind": "var", "id": {"idx": 3}},
+                       {"kind": "var", "id": {"idx": 17}}]},
+                     "type": {"kind": "object"},
+                     "kind": "vdecl",
+                     "body":
+                     {"kind": "jmp",
+                      "jp": {"idx": 10},
+                      "args": [{"kind": "var", "id": {"idx": 18}}]}}}}}},
+                {"kind": "ctor",
+                 "info":
+                 {"usize": 0,
+                  "ssize": 0,
+                  "size": 0,
+                  "name": "Bool.true",
+                  "cidx": 1},
+                 "body":
+                 {"x": {"idx": 19},
+                  "value":
+                  {"value": {"value": "8", "kind": "num"}, "kind": "lit"},
+                  "type": {"kind": "tagged"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 20},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "Nat.mod",
+                    "args":
+                    [{"kind": "var", "id": {"idx": 4}},
+                     {"kind": "var", "id": {"idx": 19}}]},
+                   "type": {"kind": "tobject"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 21},
+                    "value":
+                    {"kind": "fap",
+                     "fn":
+                     "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Shake256.lanesToBytes.spec_0._redArg._boxed_const_1",
+                     "args": []},
+                    "type": {"kind": "tobject"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 22},
+                     "value":
+                     {"kind": "fap",
+                      "fn": "Array.get!InternalBorrowed",
+                      "args":
+                      [{"kind": "erased"},
+                       {"kind": "var", "id": {"idx": 21}},
+                       {"kind": "var", "id": {"idx": 1}},
+                       {"kind": "var", "id": {"idx": 13}}]},
+                     "type": {"kind": "tobject"},
+                     "kind": "vdecl",
+                     "body":
+                     {"x": {"idx": 13},
+                      "persistent": false,
+                      "n": 1,
+                      "kind": "dec",
+                      "checkRef": true,
+                      "body":
+                      {"x": {"idx": 23},
+                       "value":
+                       {"kind": "fap",
+                        "fn": "Nat.mul",
+                        "args":
+                        [{"kind": "var", "id": {"idx": 19}},
+                         {"kind": "var", "id": {"idx": 20}}]},
+                       "type": {"kind": "tobject"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"idx": 20},
+                        "persistent": false,
+                        "n": 1,
+                        "kind": "dec",
+                        "checkRef": true,
+                        "body":
+                        {"x": {"idx": 24},
+                         "value":
+                         {"kind": "fap",
+                          "fn": "UInt64.ofNat",
+                          "args": [{"kind": "var", "id": {"idx": 23}}]},
+                         "type": {"kind": "uint64"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 23},
+                          "persistent": false,
+                          "n": 1,
+                          "kind": "dec",
+                          "checkRef": true,
+                          "body":
+                          {"x": {"idx": 25},
+                           "value": {"x": {"idx": 22}, "kind": "unbox"},
+                           "type": {"kind": "uint64"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"idx": 26},
+                            "value":
+                            {"kind": "fap",
+                             "fn": "UInt64.shiftRight",
+                             "args":
+                             [{"kind": "var", "id": {"idx": 25}},
+                              {"kind": "var", "id": {"idx": 24}}]},
+                            "type": {"kind": "uint64"},
+                            "kind": "vdecl",
+                            "body":
+                            {"x": {"idx": 27},
+                             "value":
+                             {"value": {"value": "255", "kind": "num"},
+                              "kind": "lit"},
+                             "type": {"kind": "uint64"},
+                             "kind": "vdecl",
+                             "body":
+                             {"x": {"idx": 28},
+                              "value":
+                              {"kind": "fap",
+                               "fn": "UInt64.land",
+                               "args":
+                               [{"kind": "var", "id": {"idx": 26}},
+                                {"kind": "var", "id": {"idx": 27}}]},
+                              "type": {"kind": "uint64"},
+                              "kind": "vdecl",
+                              "body":
+                              {"x": {"idx": 29},
+                               "value":
+                               {"kind": "fap",
+                                "fn": "UInt64.toUInt8",
+                                "args": [{"kind": "var", "id": {"idx": 28}}]},
+                               "type": {"kind": "uint8"},
+                               "kind": "vdecl",
+                               "body":
+                               {"x": {"idx": 30},
+                                "value":
+                                {"x": {"idx": 29},
+                                 "type": {"kind": "uint8"},
+                                 "kind": "box"},
+                                "type": {"kind": "tobject"},
+                                "kind": "vdecl",
+                                "body":
+                                {"x": {"idx": 31},
+                                 "value":
+                                 {"kind": "fap",
+                                  "fn": "Array.push",
+                                  "args":
+                                  [{"kind": "erased"},
+                                   {"kind": "var", "id": {"idx": 3}},
+                                   {"kind": "var", "id": {"idx": 30}}]},
+                                 "type": {"kind": "object"},
+                                 "kind": "vdecl",
+                                 "body":
+                                 {"kind": "jmp",
+                                  "jp": {"idx": 10},
+                                  "args":
+                                  [{"kind": "var",
+                                    "id":
+                                    {"idx":
+                                     31}}]}}}}}}}}}}}}}}}}}}]}}}}}}]}}}}}}]}

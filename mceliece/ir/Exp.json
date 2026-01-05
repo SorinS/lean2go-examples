@@ -1,0 +1,2458 @@
+{"version": 1,
+ "imports": ["Init"],
+ "format": "ir",
+ "decls":
+ [{"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_13",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_12",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "exp",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "exp._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_19",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_18",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Lean.mkAtom",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "expIter._redArg._closed_4",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Id.instMonad._lam_4._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "expIter",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "expIter._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "Parser", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_3",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "tacticSeq", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "expIter._redArg._closed_7",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "expIter._redArg._closed_1", "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"kind": "fap", "fn": "expIter._redArg._closed_0", "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 2, "name": "Functor.mk", "cidx": 0},
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_7",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_6",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_2",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_1",
+       "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "fap",
+        "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "fap",
+         "fn": "Lean.Name.mkStr4",
+         "args":
+         [{"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "exp._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value":
+    {"kind": "fap",
+     "fn": "exp._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_17",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_16",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_11",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_10",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_2",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_1",
+       "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "fap",
+        "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "fap",
+         "fn": "Lean.Name.mkStr4",
+         "args":
+         [{"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_2",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "Tactic", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "expIter._redArg._closed_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Id.instMonad._lam_1._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_32",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_31",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_4",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_23",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "rfl", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_4",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_3",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_2",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_1",
+       "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "fap",
+        "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "fap",
+         "fn": "Lean.Name.mkStr4",
+         "args":
+         [{"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "expIter._redArg._closed_5",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Id.instMonad._lam_5._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_30",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_29",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_7",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_22",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_21",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_2",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_1",
+       "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "fap",
+        "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "fap",
+         "fn": "Lean.Name.mkStr4",
+         "args":
+         [{"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_24",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_23",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Lean.mkAtom",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_8",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "null", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "object"}, "borrow": false}],
+   "name": "expIter._redArg._lam_0",
+   "kind": "fdecl",
+   "body":
+   {"value":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "inc",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 7},
+      "value":
+      {"x": {"idx": 1},
+       "kind": "ap",
+       "args":
+       [{"kind": "var", "id": {"idx": 4}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 8},
+       "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 9},
+        "value":
+        {"kind": "fap",
+         "fn": "Nat.shiftRight",
+         "args":
+         [{"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 8}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 5},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 10},
+          "value":
+          {"kind": "ctor",
+           "info":
+           {"usize": 0, "ssize": 0, "size": 2, "name": "MProd.mk", "cidx": 0},
+           "args":
+           [{"kind": "var", "id": {"idx": 9}},
+            {"kind": "var", "id": {"idx": 6}}]},
+          "type": {"kind": "object"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 11},
+           "value":
+           {"kind": "ctor",
+            "info":
+            {"usize": 0, "ssize": 0, "size": 2, "name": "MProd.mk", "cidx": 0},
+            "args":
+            [{"kind": "var", "id": {"idx": 7}},
+             {"kind": "var", "id": {"idx": 10}}]},
+           "type": {"kind": "object"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 12},
+            "value":
+            {"kind": "ctor",
+             "info":
+             {"usize": 0,
+              "ssize": 0,
+              "size": 1,
+              "name": "ForInStep.yield",
+              "cidx": 1},
+             "args": [{"kind": "var", "id": {"idx": 11}}]},
+            "type": {"kind": "object"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"kind": "var", "id": {"idx": 12}}, "kind": "ret"}}}}}}}}},
+    "params":
+    [{"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false},
+     {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+     {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+    "kind": "jdecl",
+    "jp": {"idx": 13},
+    "body":
+    {"x": {"idx": 14},
+     "value": {"x": {"idx": 3}, "kind": "isShared"},
+     "type": {"kind": "uint8"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 14},
+      "kind": "case",
+      "alts":
+      [{"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+        "body":
+        {"x": {"idx": 15},
+         "value": {"x": {"idx": 3}, "kind": "proj", "i": 1},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 16},
+          "value": {"x": {"idx": 15}, "kind": "isShared"},
+          "type": {"kind": "uint8"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 16},
+           "kind": "case",
+           "alts":
+           [{"kind": "ctor",
+             "info":
+             {"usize": 0,
+              "ssize": 0,
+              "size": 0,
+              "name": "Bool.false",
+              "cidx": 0},
+             "body":
+             {"x": {"idx": 17},
+              "value": {"x": {"idx": 3}, "kind": "proj", "i": 0},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 18},
+               "value": {"x": {"idx": 15}, "kind": "proj", "i": 0},
+               "type": {"kind": "tobject"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 19},
+                "value": {"x": {"idx": 15}, "kind": "proj", "i": 1},
+                "type": {"kind": "tobject"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 20},
+                 "value":
+                 {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+                 "type": {"kind": "tagged"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 21},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "Nat.decLt",
+                   "args":
+                   [{"kind": "var", "id": {"idx": 20}},
+                    {"kind": "var", "id": {"idx": 18}}]},
+                  "type": {"kind": "uint8"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 21},
+                   "kind": "case",
+                   "alts":
+                   [{"kind": "ctor",
+                     "info":
+                     {"usize": 0,
+                      "ssize": 0,
+                      "size": 0,
+                      "name": "Bool.false",
+                      "cidx": 0},
+                     "body":
+                     {"x": {"idx": 1},
+                      "persistent": false,
+                      "n": 1,
+                      "kind": "dec",
+                      "checkRef": true,
+                      "body":
+                      {"x": {"idx": 22},
+                       "value":
+                       {"kind": "ctor",
+                        "info":
+                        {"usize": 0,
+                         "ssize": 0,
+                         "size": 1,
+                         "name": "ForInStep.done",
+                         "cidx": 0},
+                        "args": [{"kind": "var", "id": {"idx": 3}}]},
+                       "type": {"kind": "object"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"kind": "var", "id": {"idx": 22}},
+                        "kind": "ret"}}}},
+                    {"kind": "ctor",
+                     "info":
+                     {"usize": 0,
+                      "ssize": 0,
+                      "size": 0,
+                      "name": "Bool.true",
+                      "cidx": 1},
+                     "body":
+                     {"x": {"idx": 15},
+                      "kind": "del",
+                      "body":
+                      {"x": {"idx": 3},
+                       "kind": "del",
+                       "body":
+                       {"x": {"idx": 23},
+                        "value":
+                        {"value": {"value": "2", "kind": "num"}, "kind": "lit"},
+                        "type": {"kind": "tagged"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 24},
+                         "value":
+                         {"kind": "fap",
+                          "fn": "Nat.mod",
+                          "args":
+                          [{"kind": "var", "id": {"idx": 18}},
+                           {"kind": "var", "id": {"idx": 23}}]},
+                         "type": {"kind": "tobject"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 25},
+                          "value":
+                          {"value": {"value": "1", "kind": "num"},
+                           "kind": "lit"},
+                          "type": {"kind": "tagged"},
+                          "kind": "vdecl",
+                          "body":
+                          {"x": {"idx": 26},
+                           "value":
+                           {"kind": "fap",
+                            "fn": "Nat.decEq",
+                            "args":
+                            [{"kind": "var", "id": {"idx": 24}},
+                             {"kind": "var", "id": {"idx": 25}}]},
+                           "type": {"kind": "uint8"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"idx": 24},
+                            "persistent": false,
+                            "n": 1,
+                            "kind": "dec",
+                            "checkRef": true,
+                            "body":
+                            {"x": {"idx": 26},
+                             "kind": "case",
+                             "alts":
+                             [{"kind": "ctor",
+                               "info":
+                               {"usize": 0,
+                                "ssize": 0,
+                                "size": 0,
+                                "name": "Bool.false",
+                                "cidx": 0},
+                               "body":
+                               {"kind": "jmp",
+                                "jp": {"idx": 13},
+                                "args":
+                                [{"kind": "var", "id": {"idx": 17}},
+                                 {"kind": "var", "id": {"idx": 18}},
+                                 {"kind": "var", "id": {"idx": 19}}]}},
+                              {"kind": "ctor",
+                               "info":
+                               {"usize": 0,
+                                "ssize": 0,
+                                "size": 0,
+                                "name": "Bool.true",
+                                "cidx": 1},
+                               "body":
+                               {"x": {"idx": 1},
+                                "persistent": false,
+                                "n": 1,
+                                "kind": "inc",
+                                "checkRef": true,
+                                "body":
+                                {"x": {"idx": 17},
+                                 "persistent": false,
+                                 "n": 1,
+                                 "kind": "inc",
+                                 "checkRef": true,
+                                 "body":
+                                 {"x": {"idx": 27},
+                                  "value":
+                                  {"x": {"idx": 1},
+                                   "kind": "ap",
+                                   "args":
+                                   [{"kind": "var", "id": {"idx": 19}},
+                                    {"kind": "var", "id": {"idx": 17}}]},
+                                  "type": {"kind": "tobject"},
+                                  "kind": "vdecl",
+                                  "body":
+                                  {"kind": "jmp",
+                                   "jp": {"idx": 13},
+                                   "args":
+                                   [{"kind": "var", "id": {"idx": 17}},
+                                    {"kind": "var", "id": {"idx": 18}},
+                                    {"kind": "var",
+                                     "id": {"idx": 27}}]}}}}}]}}}}}}}}}]}}}}}}},
+            {"kind": "ctor",
+             "info":
+             {"usize": 0,
+              "ssize": 0,
+              "size": 0,
+              "name": "Bool.true",
+              "cidx": 1},
+             "body":
+             {"x": {"idx": 28},
+              "value": {"x": {"idx": 3}, "kind": "proj", "i": 0},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 29},
+               "value": {"x": {"idx": 15}, "kind": "proj", "i": 0},
+               "type": {"kind": "tobject"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 30},
+                "value": {"x": {"idx": 15}, "kind": "proj", "i": 1},
+                "type": {"kind": "tobject"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 30},
+                 "persistent": false,
+                 "n": 1,
+                 "kind": "inc",
+                 "checkRef": true,
+                 "body":
+                 {"x": {"idx": 29},
+                  "persistent": false,
+                  "n": 1,
+                  "kind": "inc",
+                  "checkRef": true,
+                  "body":
+                  {"x": {"idx": 15},
+                   "persistent": false,
+                   "n": 1,
+                   "kind": "dec",
+                   "checkRef": true,
+                   "body":
+                   {"x": {"idx": 31},
+                    "value":
+                    {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+                    "type": {"kind": "tagged"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 32},
+                     "value":
+                     {"kind": "fap",
+                      "fn": "Nat.decLt",
+                      "args":
+                      [{"kind": "var", "id": {"idx": 31}},
+                       {"kind": "var", "id": {"idx": 29}}]},
+                     "type": {"kind": "uint8"},
+                     "kind": "vdecl",
+                     "body":
+                     {"x": {"idx": 32},
+                      "kind": "case",
+                      "alts":
+                      [{"kind": "ctor",
+                        "info":
+                        {"usize": 0,
+                         "ssize": 0,
+                         "size": 0,
+                         "name": "Bool.false",
+                         "cidx": 0},
+                        "body":
+                        {"x": {"idx": 1},
+                         "persistent": false,
+                         "n": 1,
+                         "kind": "dec",
+                         "checkRef": true,
+                         "body":
+                         {"x": {"idx": 33},
+                          "value":
+                          {"kind": "ctor",
+                           "info":
+                           {"usize": 0,
+                            "ssize": 0,
+                            "size": 2,
+                            "name": "MProd.mk",
+                            "cidx": 0},
+                           "args":
+                           [{"kind": "var", "id": {"idx": 29}},
+                            {"kind": "var", "id": {"idx": 30}}]},
+                          "type": {"kind": "object"},
+                          "kind": "vdecl",
+                          "body":
+                          {"y": {"kind": "var", "id": {"idx": 33}},
+                           "x": {"idx": 3},
+                           "kind": "set",
+                           "i": 1,
+                           "body":
+                           {"x": {"idx": 34},
+                            "value":
+                            {"kind": "ctor",
+                             "info":
+                             {"usize": 0,
+                              "ssize": 0,
+                              "size": 1,
+                              "name": "ForInStep.done",
+                              "cidx": 0},
+                             "args": [{"kind": "var", "id": {"idx": 3}}]},
+                            "type": {"kind": "object"},
+                            "kind": "vdecl",
+                            "body":
+                            {"x": {"kind": "var", "id": {"idx": 34}},
+                             "kind": "ret"}}}}}},
+                       {"kind": "ctor",
+                        "info":
+                        {"usize": 0,
+                         "ssize": 0,
+                         "size": 0,
+                         "name": "Bool.true",
+                         "cidx": 1},
+                        "body":
+                        {"x": {"idx": 3},
+                         "kind": "del",
+                         "body":
+                         {"x": {"idx": 35},
+                          "value":
+                          {"value": {"value": "2", "kind": "num"},
+                           "kind": "lit"},
+                          "type": {"kind": "tagged"},
+                          "kind": "vdecl",
+                          "body":
+                          {"x": {"idx": 36},
+                           "value":
+                           {"kind": "fap",
+                            "fn": "Nat.mod",
+                            "args":
+                            [{"kind": "var", "id": {"idx": 29}},
+                             {"kind": "var", "id": {"idx": 35}}]},
+                           "type": {"kind": "tobject"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"idx": 37},
+                            "value":
+                            {"value": {"value": "1", "kind": "num"},
+                             "kind": "lit"},
+                            "type": {"kind": "tagged"},
+                            "kind": "vdecl",
+                            "body":
+                            {"x": {"idx": 38},
+                             "value":
+                             {"kind": "fap",
+                              "fn": "Nat.decEq",
+                              "args":
+                              [{"kind": "var", "id": {"idx": 36}},
+                               {"kind": "var", "id": {"idx": 37}}]},
+                             "type": {"kind": "uint8"},
+                             "kind": "vdecl",
+                             "body":
+                             {"x": {"idx": 36},
+                              "persistent": false,
+                              "n": 1,
+                              "kind": "dec",
+                              "checkRef": true,
+                              "body":
+                              {"x": {"idx": 38},
+                               "kind": "case",
+                               "alts":
+                               [{"kind": "ctor",
+                                 "info":
+                                 {"usize": 0,
+                                  "ssize": 0,
+                                  "size": 0,
+                                  "name": "Bool.false",
+                                  "cidx": 0},
+                                 "body":
+                                 {"kind": "jmp",
+                                  "jp": {"idx": 13},
+                                  "args":
+                                  [{"kind": "var", "id": {"idx": 28}},
+                                   {"kind": "var", "id": {"idx": 29}},
+                                   {"kind": "var", "id": {"idx": 30}}]}},
+                                {"kind": "ctor",
+                                 "info":
+                                 {"usize": 0,
+                                  "ssize": 0,
+                                  "size": 0,
+                                  "name": "Bool.true",
+                                  "cidx": 1},
+                                 "body":
+                                 {"x": {"idx": 1},
+                                  "persistent": false,
+                                  "n": 1,
+                                  "kind": "inc",
+                                  "checkRef": true,
+                                  "body":
+                                  {"x": {"idx": 28},
+                                   "persistent": false,
+                                   "n": 1,
+                                   "kind": "inc",
+                                   "checkRef": true,
+                                   "body":
+                                   {"x": {"idx": 39},
+                                    "value":
+                                    {"x": {"idx": 1},
+                                     "kind": "ap",
+                                     "args":
+                                     [{"kind": "var", "id": {"idx": 30}},
+                                      {"kind": "var", "id": {"idx": 28}}]},
+                                    "type": {"kind": "tobject"},
+                                    "kind": "vdecl",
+                                    "body":
+                                    {"kind": "jmp",
+                                     "jp": {"idx": 13},
+                                     "args":
+                                     [{"kind": "var", "id": {"idx": 28}},
+                                      {"kind": "var", "id": {"idx": 29}},
+                                      {"kind": "var",
+                                       "id":
+                                       {"idx":
+                                        39}}]}}}}}]}}}}}}}}]}}}}}}}}}}]}}}},
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+        "body":
+        {"x": {"idx": 40},
+         "value": {"x": {"idx": 3}, "kind": "proj", "i": 1},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 41},
+          "value": {"x": {"idx": 3}, "kind": "proj", "i": 0},
+          "type": {"kind": "tobject"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 40},
+           "persistent": false,
+           "n": 1,
+           "kind": "inc",
+           "checkRef": true,
+           "body":
+           {"x": {"idx": 41},
+            "persistent": false,
+            "n": 1,
+            "kind": "inc",
+            "checkRef": true,
+            "body":
+            {"x": {"idx": 3},
+             "persistent": false,
+             "n": 1,
+             "kind": "dec",
+             "checkRef": true,
+             "body":
+             {"x": {"idx": 42},
+              "value": {"x": {"idx": 40}, "kind": "proj", "i": 0},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 42},
+               "persistent": false,
+               "n": 1,
+               "kind": "inc",
+               "checkRef": true,
+               "body":
+               {"x": {"idx": 43},
+                "value": {"x": {"idx": 40}, "kind": "proj", "i": 1},
+                "type": {"kind": "tobject"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 43},
+                 "persistent": false,
+                 "n": 1,
+                 "kind": "inc",
+                 "checkRef": true,
+                 "body":
+                 {"x": {"idx": 44},
+                  "value": {"x": {"idx": 40}, "n": 2, "kind": "reset"},
+                  "type": {"kind": "tobject"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 45},
+                   "value":
+                   {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+                   "type": {"kind": "tagged"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 46},
+                    "value":
+                    {"kind": "fap",
+                     "fn": "Nat.decLt",
+                     "args":
+                     [{"kind": "var", "id": {"idx": 45}},
+                      {"kind": "var", "id": {"idx": 42}}]},
+                    "type": {"kind": "uint8"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 46},
+                     "kind": "case",
+                     "alts":
+                     [{"kind": "ctor",
+                       "info":
+                       {"usize": 0,
+                        "ssize": 0,
+                        "size": 0,
+                        "name": "Bool.false",
+                        "cidx": 0},
+                       "body":
+                       {"x": {"idx": 1},
+                        "persistent": false,
+                        "n": 1,
+                        "kind": "dec",
+                        "checkRef": true,
+                        "body":
+                        {"x": {"idx": 47},
+                         "value":
+                         {"x": {"idx": 44},
+                          "updtHeader": false,
+                          "kind": "reuse",
+                          "info":
+                          {"usize": 0,
+                           "ssize": 0,
+                           "size": 2,
+                           "name": "MProd.mk",
+                           "cidx": 0},
+                          "args":
+                          [{"kind": "var", "id": {"idx": 42}},
+                           {"kind": "var", "id": {"idx": 43}}]},
+                         "type": {"kind": "object"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 48},
+                          "value":
+                          {"kind": "ctor",
+                           "info":
+                           {"usize": 0,
+                            "ssize": 0,
+                            "size": 2,
+                            "name": "MProd.mk",
+                            "cidx": 0},
+                           "args":
+                           [{"kind": "var", "id": {"idx": 41}},
+                            {"kind": "var", "id": {"idx": 47}}]},
+                          "type": {"kind": "object"},
+                          "kind": "vdecl",
+                          "body":
+                          {"x": {"idx": 49},
+                           "value":
+                           {"kind": "ctor",
+                            "info":
+                            {"usize": 0,
+                             "ssize": 0,
+                             "size": 1,
+                             "name": "ForInStep.done",
+                             "cidx": 0},
+                            "args": [{"kind": "var", "id": {"idx": 48}}]},
+                           "type": {"kind": "object"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"kind": "var", "id": {"idx": 49}},
+                            "kind": "ret"}}}}}},
+                      {"kind": "ctor",
+                       "info":
+                       {"usize": 0,
+                        "ssize": 0,
+                        "size": 0,
+                        "name": "Bool.true",
+                        "cidx": 1},
+                       "body":
+                       {"x": {"idx": 44},
+                        "persistent": false,
+                        "n": 1,
+                        "kind": "dec",
+                        "checkRef": true,
+                        "body":
+                        {"x": {"idx": 50},
+                         "value":
+                         {"value": {"value": "2", "kind": "num"},
+                          "kind": "lit"},
+                         "type": {"kind": "tagged"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 51},
+                          "value":
+                          {"kind": "fap",
+                           "fn": "Nat.mod",
+                           "args":
+                           [{"kind": "var", "id": {"idx": 42}},
+                            {"kind": "var", "id": {"idx": 50}}]},
+                          "type": {"kind": "tobject"},
+                          "kind": "vdecl",
+                          "body":
+                          {"x": {"idx": 52},
+                           "value":
+                           {"value": {"value": "1", "kind": "num"},
+                            "kind": "lit"},
+                           "type": {"kind": "tagged"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"idx": 53},
+                            "value":
+                            {"kind": "fap",
+                             "fn": "Nat.decEq",
+                             "args":
+                             [{"kind": "var", "id": {"idx": 51}},
+                              {"kind": "var", "id": {"idx": 52}}]},
+                            "type": {"kind": "uint8"},
+                            "kind": "vdecl",
+                            "body":
+                            {"x": {"idx": 51},
+                             "persistent": false,
+                             "n": 1,
+                             "kind": "dec",
+                             "checkRef": true,
+                             "body":
+                             {"x": {"idx": 53},
+                              "kind": "case",
+                              "alts":
+                              [{"kind": "ctor",
+                                "info":
+                                {"usize": 0,
+                                 "ssize": 0,
+                                 "size": 0,
+                                 "name": "Bool.false",
+                                 "cidx": 0},
+                                "body":
+                                {"kind": "jmp",
+                                 "jp": {"idx": 13},
+                                 "args":
+                                 [{"kind": "var", "id": {"idx": 41}},
+                                  {"kind": "var", "id": {"idx": 42}},
+                                  {"kind": "var", "id": {"idx": 43}}]}},
+                               {"kind": "ctor",
+                                "info":
+                                {"usize": 0,
+                                 "ssize": 0,
+                                 "size": 0,
+                                 "name": "Bool.true",
+                                 "cidx": 1},
+                                "body":
+                                {"x": {"idx": 1},
+                                 "persistent": false,
+                                 "n": 1,
+                                 "kind": "inc",
+                                 "checkRef": true,
+                                 "body":
+                                 {"x": {"idx": 41},
+                                  "persistent": false,
+                                  "n": 1,
+                                  "kind": "inc",
+                                  "checkRef": true,
+                                  "body":
+                                  {"x": {"idx": 54},
+                                   "value":
+                                   {"x": {"idx": 1},
+                                    "kind": "ap",
+                                    "args":
+                                    [{"kind": "var", "id": {"idx": 43}},
+                                     {"kind": "var", "id": {"idx": 41}}]},
+                                   "type": {"kind": "tobject"},
+                                   "kind": "vdecl",
+                                   "body":
+                                   {"kind": "jmp",
+                                    "jp": {"idx": 13},
+                                    "args":
+                                    [{"kind": "var", "id": {"idx": 41}},
+                                     {"kind": "var", "id": {"idx": 42}},
+                                     {"kind": "var",
+                                      "id":
+                                      {"idx":
+                                       54}}]}}}}}]}}}}}}}}]}}}}}}}}}}}}}}]}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_10",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "intro", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "expIter._redArg._closed_6",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Id.instMonad._lam_6", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_5",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Array.empty", "args": [{"kind": "erased"}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "expIter._redArg._closed_2",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Id.instMonad._lam_2._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "expIter._redArg._closed_9",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "expIter._redArg._closed_6", "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"kind": "fap", "fn": "expIter._redArg._closed_8", "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0, "ssize": 0, "size": 2, "name": "Monad.mk", "cidx": 0},
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_20",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_19",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_17",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "expIter._redArg._closed_3",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Id.instMonad._lam_3", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_21",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "tacticRfl", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_32",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "Lean", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_18",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": ";", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "expIter._redArg._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Id.instMonad._lam_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_16",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_15",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_11",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_25",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_24",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "expIter._redArg._closed_8",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "expIter._redArg._closed_5", "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"kind": "fap", "fn": "expIter._redArg._closed_4", "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value": {"kind": "fap", "fn": "expIter._redArg._closed_3", "args": []},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value": {"kind": "fap", "fn": "expIter._redArg._closed_2", "args": []},
+       "type": {"kind": "tobject"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value": {"kind": "fap", "fn": "expIter._redArg._closed_7", "args": []},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 6},
+         "value":
+         {"kind": "ctor",
+          "info":
+          {"usize": 0,
+           "ssize": 0,
+           "size": 5,
+           "name": "Applicative.mk",
+           "cidx": 0},
+          "args":
+          [{"kind": "var", "id": {"idx": 5}},
+           {"kind": "var", "id": {"idx": 4}},
+           {"kind": "var", "id": {"idx": 3}},
+           {"kind": "var", "id": {"idx": 2}},
+           {"kind": "var", "id": {"idx": 1}}]},
+         "type": {"kind": "object"},
+         "kind": "vdecl",
+         "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_12",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_10",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Lean.mkAtom",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_28",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_27",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_9",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_27",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_26",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_20",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_14",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_5",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_9",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_15",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_14",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_13",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "expIter._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value": {"kind": "fap", "fn": "expIter._redArg._closed_9", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "value": {"x": {"idx": 1}, "kind": "proj", "i": 0},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "persistent": false,
+      "n": 1,
+      "kind": "inc",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 6},
+       "value": {"x": {"idx": 1}, "kind": "proj", "i": 1},
+       "type": {"kind": "tobject"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "persistent": false,
+        "n": 1,
+        "kind": "inc",
+        "checkRef": true,
+        "body":
+        {"x": {"idx": 1},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": false,
+         "body":
+         {"x": {"idx": 7},
+          "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+          "type": {"kind": "tagged"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 8},
+           "value":
+           {"kind": "fap",
+            "fn": "Nat.decEq",
+            "args":
+            [{"kind": "var", "id": {"idx": 3}},
+             {"kind": "var", "id": {"idx": 7}}]},
+           "type": {"kind": "uint8"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 8},
+            "kind": "case",
+            "alts":
+            [{"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.false",
+               "cidx": 0},
+              "body":
+              {"x": {"idx": 9},
+               "value":
+               {"kind": "pap",
+                "fn": "expIter._redArg._lam_0",
+                "args": [{"kind": "var", "id": {"idx": 5}}]},
+               "type": {"kind": "object"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 10},
+                "value":
+                {"kind": "ctor",
+                 "info":
+                 {"usize": 0,
+                  "ssize": 0,
+                  "size": 2,
+                  "name": "MProd.mk",
+                  "cidx": 0},
+                 "args":
+                 [{"kind": "var", "id": {"idx": 3}},
+                  {"kind": "var", "id": {"idx": 6}}]},
+                "type": {"kind": "object"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 11},
+                 "value":
+                 {"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 2,
+                   "name": "MProd.mk",
+                   "cidx": 0},
+                  "args":
+                  [{"kind": "var", "id": {"idx": 2}},
+                   {"kind": "var", "id": {"idx": 10}}]},
+                 "type": {"kind": "object"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 12},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "_private.Init.While.0.Lean.Loop.forIn.loop._redArg",
+                   "args":
+                   [{"kind": "var", "id": {"idx": 4}},
+                    {"kind": "var", "id": {"idx": 9}},
+                    {"kind": "var", "id": {"idx": 11}}]},
+                  "type": {"kind": "tobject"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 13},
+                   "value": {"x": {"idx": 12}, "kind": "proj", "i": 1},
+                   "type": {"kind": "tobject"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 13},
+                    "persistent": false,
+                    "n": 1,
+                    "kind": "inc",
+                    "checkRef": true,
+                    "body":
+                    {"x": {"idx": 12},
+                     "persistent": false,
+                     "n": 1,
+                     "kind": "dec",
+                     "checkRef": true,
+                     "body":
+                     {"x": {"idx": 14},
+                      "value": {"x": {"idx": 13}, "kind": "proj", "i": 1},
+                      "type": {"kind": "tobject"},
+                      "kind": "vdecl",
+                      "body":
+                      {"x": {"idx": 14},
+                       "persistent": false,
+                       "n": 1,
+                       "kind": "inc",
+                       "checkRef": true,
+                       "body":
+                       {"x": {"idx": 13},
+                        "persistent": false,
+                        "n": 1,
+                        "kind": "dec",
+                        "checkRef": true,
+                        "body":
+                        {"x": {"kind": "var", "id": {"idx": 14}},
+                         "kind": "ret"}}}}}}}}}}}},
+             {"kind": "ctor",
+              "info":
+              {"usize": 0,
+               "ssize": 0,
+               "size": 0,
+               "name": "Bool.true",
+               "cidx": 1},
+              "body":
+              {"x": {"idx": 5},
+               "persistent": false,
+               "n": 1,
+               "kind": "dec",
+               "checkRef": true,
+               "body":
+               {"x": {"idx": 4},
+                "persistent": true,
+                "n": 1,
+                "kind": "dec",
+                "checkRef": false,
+                "body":
+                {"x": {"idx": 3},
+                 "persistent": false,
+                 "n": 1,
+                 "kind": "dec",
+                 "checkRef": true,
+                 "body":
+                 {"x": {"idx": 2},
+                  "persistent": false,
+                  "n": 1,
+                  "kind": "dec",
+                  "checkRef": true,
+                  "body":
+                  {"x": {"kind": "var", "id": {"idx": 6}},
+                   "kind": "ret"}}}}}}]}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "exp._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 4},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 5},
+     "value":
+     {"kind": "fap",
+      "fn": "Nat.decEq",
+      "args":
+      [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+     "type": {"kind": "uint8"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "kind": "case",
+      "alts":
+      [{"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+        "body":
+        {"x": {"idx": 6},
+         "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+         "type": {"kind": "tagged"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 7},
+          "value":
+          {"kind": "fap",
+           "fn": "Nat.decEq",
+           "args":
+           [{"kind": "var", "id": {"idx": 3}},
+            {"kind": "var", "id": {"idx": 6}}]},
+          "type": {"kind": "uint8"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 7},
+           "kind": "case",
+           "alts":
+           [{"kind": "ctor",
+             "info":
+             {"usize": 0,
+              "ssize": 0,
+              "size": 0,
+              "name": "Bool.false",
+              "cidx": 0},
+             "body":
+             {"x": {"idx": 8},
+              "value": {"x": {"idx": 1}, "kind": "proj", "i": 0},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 8},
+               "persistent": false,
+               "n": 1,
+               "kind": "inc",
+               "checkRef": true,
+               "body":
+               {"x": {"idx": 9},
+                "value":
+                {"value": {"value": "2", "kind": "num"}, "kind": "lit"},
+                "type": {"kind": "tagged"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 10},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "Nat.shiftRight",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 3}},
+                   {"kind": "var", "id": {"idx": 6}}]},
+                 "type": {"kind": "tobject"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 2},
+                  "persistent": false,
+                  "n": 1,
+                  "kind": "inc",
+                  "checkRef": true,
+                  "body":
+                  {"x": {"idx": 11},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "exp._redArg",
+                    "args":
+                    [{"kind": "var", "id": {"idx": 1}},
+                     {"kind": "var", "id": {"idx": 2}},
+                     {"kind": "var", "id": {"idx": 10}}]},
+                   "type": {"kind": "tobject"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 10},
+                    "persistent": false,
+                    "n": 1,
+                    "kind": "dec",
+                    "checkRef": true,
+                    "body":
+                    {"x": {"idx": 8},
+                     "persistent": false,
+                     "n": 1,
+                     "kind": "inc",
+                     "checkRef": true,
+                     "body":
+                     {"x": {"idx": 11},
+                      "persistent": false,
+                      "n": 1,
+                      "kind": "inc",
+                      "checkRef": true,
+                      "body":
+                      {"x": {"idx": 12},
+                       "value":
+                       {"x": {"idx": 8},
+                        "kind": "ap",
+                        "args":
+                        [{"kind": "var", "id": {"idx": 11}},
+                         {"kind": "var", "id": {"idx": 11}}]},
+                       "type": {"kind": "tobject"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"idx": 13},
+                        "value":
+                        {"kind": "fap",
+                         "fn": "Nat.mod",
+                         "args":
+                         [{"kind": "var", "id": {"idx": 3}},
+                          {"kind": "var", "id": {"idx": 9}}]},
+                        "type": {"kind": "tobject"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 14},
+                         "value":
+                         {"kind": "fap",
+                          "fn": "Nat.decEq",
+                          "args":
+                          [{"kind": "var", "id": {"idx": 13}},
+                           {"kind": "var", "id": {"idx": 4}}]},
+                         "type": {"kind": "uint8"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 13},
+                          "persistent": false,
+                          "n": 1,
+                          "kind": "dec",
+                          "checkRef": true,
+                          "body":
+                          {"x": {"idx": 14},
+                           "kind": "case",
+                           "alts":
+                           [{"kind": "ctor",
+                             "info":
+                             {"usize": 0,
+                              "ssize": 0,
+                              "size": 0,
+                              "name": "Bool.false",
+                              "cidx": 0},
+                             "body":
+                             {"x": {"idx": 15},
+                              "value":
+                              {"x": {"idx": 8},
+                               "kind": "ap",
+                               "args":
+                               [{"kind": "var", "id": {"idx": 12}},
+                                {"kind": "var", "id": {"idx": 2}}]},
+                              "type": {"kind": "tobject"},
+                              "kind": "vdecl",
+                              "body":
+                              {"x": {"kind": "var", "id": {"idx": 15}},
+                               "kind": "ret"}}},
+                            {"kind": "ctor",
+                             "info":
+                             {"usize": 0,
+                              "ssize": 0,
+                              "size": 0,
+                              "name": "Bool.true",
+                              "cidx": 1},
+                             "body":
+                             {"x": {"idx": 8},
+                              "persistent": false,
+                              "n": 1,
+                              "kind": "dec",
+                              "checkRef": true,
+                              "body":
+                              {"x": {"idx": 2},
+                               "persistent": false,
+                               "n": 1,
+                               "kind": "dec",
+                               "checkRef": true,
+                               "body":
+                               {"x": {"kind": "var", "id": {"idx": 12}},
+                                "kind": "ret"}}}}]}}}}}}}}}}}}}}},
+            {"kind": "ctor",
+             "info":
+             {"usize": 0,
+              "ssize": 0,
+              "size": 0,
+              "name": "Bool.true",
+              "cidx": 1},
+             "body":
+             {"x": {"idx": 1},
+              "persistent": false,
+              "n": 1,
+              "kind": "dec",
+              "checkRef": false,
+              "body":
+              {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}]}}}},
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+        "body":
+        {"x": {"idx": 2},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 16},
+          "value": {"x": {"idx": 1}, "kind": "proj", "i": 1},
+          "type": {"kind": "tobject"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 16},
+           "persistent": false,
+           "n": 1,
+           "kind": "inc",
+           "checkRef": true,
+           "body":
+           {"x": {"idx": 1},
+            "persistent": false,
+            "n": 1,
+            "kind": "dec",
+            "checkRef": false,
+            "body":
+            {"x": {"kind": "var", "id": {"idx": 16}}, "kind": "ret"}}}}}}]}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_6",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"value": {"value": "tacticSeq1Indented", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_29",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_28",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_9",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_8",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Lean.Name.mkStr1",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_31",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_30",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "CommMulMonoid.sq_is_self_mul._autoParam._closed_26",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_25",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "CommMulMonoid.sq_is_self_mul._autoParam._closed_22",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "exp._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 5},
+    "value":
+    {"kind": "fap",
+     "fn": "exp",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}]}

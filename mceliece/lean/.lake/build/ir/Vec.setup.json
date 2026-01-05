@@ -1,0 +1,11 @@
+{"plugins": [],
+ "package": "mceliece",
+ "options": {"autoImplicit": false},
+ "name": "Vec",
+ "isModule": false,
+ "importArts":
+ {"Range":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Range.olean"],
+  "Hadamard":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Hadamard.olean"]},
+ "dynlibs": []}

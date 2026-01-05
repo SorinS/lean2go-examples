@@ -1,0 +1,34 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["66cfe48c7f9f4757.olean"],
+  "i": "44610e27b650199c.ilean",
+  "c": "10a1dbe6512487ed.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1/bin/lean /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/UInt8Ext.lean -o /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/UInt8Ext.olean -i /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/UInt8Ext.ilean -c /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/ir/UInt8Ext.c --setup /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/ir/UInt8Ext.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "UInt8Ext.lean:13:2: `String.mk` has been deprecated: Use `String.ofList` instead",
+   "level": "warning"},
+  {"message":
+   "UInt8Ext.lean:19:2: `String.mk` has been deprecated: Use `String.ofList` instead",
+   "level": "warning"}],
+ "inputs":
+ [["UInt8Ext:deps",
+   [["deps",
+     [["mceliece/UInt8Ext:extraDep",
+       [["@mceliece:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.27.0, commit 2fcce7258eeb6e324366bc25f9058293b04b7547",
+   "6f43b597efea5d4c"],
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/UInt8Ext.lean",
+   "af6540eea8e56f19"],
+  ["options", [["-DautoImplicit=false", "4a85acb881fd49d0"]]],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "805d400dbcfcf481"}

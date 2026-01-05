@@ -1,0 +1,7 @@
+{"plugins": [],
+ "package": "shake256",
+ "options": {"autoImplicit": false},
+ "name": "Keccak",
+ "isModule": false,
+ "importArts": {},
+ "dynlibs": []}

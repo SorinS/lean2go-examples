@@ -1,0 +1,13 @@
+{"plugins": [],
+ "package": "mceliece",
+ "options": {"autoImplicit": false},
+ "name": "Mat",
+ "isModule": false,
+ "importArts":
+ {"Vec":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Vec.olean"],
+  "Range":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Range.olean"],
+  "Hadamard":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Hadamard.olean"]},
+ "dynlibs": []}

@@ -1,0 +1,27 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["b835695130048438.olean"],
+  "i": "4d7b6c865fde6985.ilean",
+  "c": "5cefd687471e3aaa.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/.lake/build/lib/lean /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1/bin/lean /Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/RC4.lean -o /Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/.lake/build/lib/lean/RC4.olean -i /Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/.lake/build/lib/lean/RC4.ilean -c /Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/.lake/build/ir/RC4.c --setup /Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/.lake/build/ir/RC4.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["RC4:deps",
+   [["deps",
+     [["rc4/rc4:extraDep", [["@rc4:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.27.0, commit 2fcce7258eeb6e324366bc25f9058293b04b7547",
+   "6f43b597efea5d4c"],
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/RC4.lean",
+   "58401634fbe444c1"],
+  ["options", [["-DautoImplicit=false", "4a85acb881fd49d0"]]],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "2eff7c1ffe71b546"}

@@ -1,0 +1,17 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs": "26a1b5a29019e8b0",
+ "log":
+ [{"message":
+   ".> MACOSX_DEPLOYMENT_TARGET=99.0 /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1/bin/clang -o /Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/.lake/build/bin/rc4 /Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/.lake/build/ir/RC4.c.o.export -L /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1/lib/lean --sysroot /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1 -L /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1/lib -L /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1/lib/libc -fuse-ld=lld -lleancpp -lInit -lStd -lLean -lleanrt -lc++ -lLake -lgmp -luv",
+   "level": "trace"}],
+ "inputs":
+ [["linkObjs",
+   [["/Users/sorins/Dev/Lean4/lean2go-examples.git/rc4/lean/.lake/build/ir/RC4.c.o.export",
+     "e9835e0bb2d280c7"]]],
+  ["linkLibs", "00000000000006bb"],
+  ["Lean 4.27.0, commit 2fcce7258eeb6e324366bc25f9058293b04b7547",
+   "6f43b597efea5d4c"],
+  ["traceArgs: #[]", "00000000000006bb"],
+  ["arm64-apple-darwin24.6.0", "77c16133d139df5a"]],
+ "depHash": "05641f1e2d0ac5f2"}

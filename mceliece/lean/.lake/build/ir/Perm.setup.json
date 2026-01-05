@@ -1,0 +1,23 @@
+{"plugins": [],
+ "package": "mceliece",
+ "options": {"autoImplicit": false},
+ "name": "Perm",
+ "isModule": false,
+ "importArts":
+ {"Vec":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Vec.olean"],
+  "UInt8Ext":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/UInt8Ext.olean"],
+  "Range":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Range.olean"],
+  "Hadamard":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Hadamard.olean"],
+  "GF":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/GF.olean"],
+  "Exp":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Exp.olean"],
+  "ByteVec":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/ByteVec.olean"],
+  "BVec":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/BVec.olean"]},
+ "dynlibs": []}

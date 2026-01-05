@@ -1,0 +1,32 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["ac052e3333b7da98.olean"],
+  "i": "bacc965faf233340.ilean",
+  "c": "a372ae50f7795e4f.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean /Users/sorins/.elan/toolchains/leanprover--lean4---v4.27.0-rc1/bin/lean /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/Main.lean -o /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Main.olean -i /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/Main.ilean -c /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/ir/Main.c --setup /Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/ir/Main.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Main:deps",
+   [["deps",
+     [["mceliece/mceliece:extraDep",
+       [["@mceliece:extraDep", "00000000000006bb"]]],
+      ["imports",
+       [["Mceliece transitive imports (legacy)", "b550e2cf906ba134"],
+        ["Mceliece:importAllArts", "57dc98ae197f6765"],
+        ["Drbg transitive imports (legacy)", "49384312c72f7702"],
+        ["Drbg:importAllArts", "9df1be2280c086e0"]]]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.27.0, commit 2fcce7258eeb6e324366bc25f9058293b04b7547",
+   "6f43b597efea5d4c"],
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/Main.lean",
+   "62803d3b97c9eb73"],
+  ["options", [["-DautoImplicit=false", "4a85acb881fd49d0"]]],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "3833d03c56093b9a"}

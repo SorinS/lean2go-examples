@@ -1,0 +1,11 @@
+{"plugins": [],
+ "package": "shake256",
+ "options": {"autoImplicit": false},
+ "name": "Drbg",
+ "isModule": false,
+ "importArts":
+ {"Shake256":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/.lake/build/lib/lean/Shake256.olean"],
+  "Keccak":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/shake256/lean/.lake/build/lib/lean/Keccak.olean"]},
+ "dynlibs": []}

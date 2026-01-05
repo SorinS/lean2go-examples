@@ -1,0 +1,9 @@
+{"plugins": [],
+ "package": "mceliece",
+ "options": {"autoImplicit": false},
+ "name": "ByteVec",
+ "isModule": false,
+ "importArts":
+ {"UInt8Ext":
+  ["/Users/sorins/Dev/Lean4/lean2go-examples.git/mceliece/lean/.lake/build/lib/lean/UInt8Ext.olean"]},
+ "dynlibs": []}

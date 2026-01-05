@@ -1,0 +1,4300 @@
+{"version": 1,
+ "imports": ["Init", "Range", "Exp"],
+ "format": "ir",
+ "decls":
+ [{"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instCommMulMonoid._closed_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Mceliece.GF.sq._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instSub",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Mceliece.GF.instAdd._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Mceliece.GF.bit._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.bit",
+      "args":
+      [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint8"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body":
+      {"x": {"idx": 5},
+       "value": {"x": {"idx": 4}, "type": {"kind": "uint8"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instMul",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Mceliece.GF.instMul._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instBEq",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Mceliece.GF.instBEq._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Mceliece.GF.instOfNat._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.instOfNat",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 3},
+      "value": {"x": {"idx": 2}, "type": {"kind": "uint16"}, "kind": "box"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.storeGF._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "2", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Array.mkEmpty",
+      "args": [{"kind": "erased"}, {"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint32"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint32"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "uint32"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "uint32"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "uint32"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value": {"x": {"idx": 4}, "kind": "proj", "i": 1},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 8},
+     "value": {"x": {"idx": 4}, "kind": "proj", "i": 2},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"value":
+      {"x": {"idx": 10},
+       "value":
+       {"kind": "fap",
+        "fn": "Nat.add",
+        "args":
+        [{"kind": "var", "id": {"idx": 6}}, {"kind": "var", "id": {"idx": 8}}]},
+       "type": {"kind": "tobject"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "persistent": false,
+        "n": 1,
+        "kind": "dec",
+        "checkRef": true,
+        "body":
+        {"x": {"idx": 11},
+         "value":
+         {"kind": "fap",
+          "fn":
+          "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0._redArg",
+          "args":
+          [{"kind": "var", "id": {"idx": 1}},
+           {"kind": "var", "id": {"idx": 2}},
+           {"kind": "var", "id": {"idx": 3}},
+           {"kind": "var", "id": {"idx": 4}},
+           {"kind": "var", "id": {"idx": 9}},
+           {"kind": "var", "id": {"idx": 10}}]},
+         "type": {"kind": "uint32"},
+         "kind": "vdecl",
+         "body": {"x": {"kind": "var", "id": {"idx": 11}}, "kind": "ret"}}}},
+      "params":
+      [{"x": {"idx": 9}, "type": {"kind": "uint32"}, "borrow": false}],
+      "kind": "jdecl",
+      "jp": {"idx": 12},
+      "body":
+      {"x": {"idx": 13},
+       "value":
+       {"kind": "fap",
+        "fn": "Nat.decLt",
+        "args":
+        [{"kind": "var", "id": {"idx": 6}}, {"kind": "var", "id": {"idx": 7}}]},
+       "type": {"kind": "uint8"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 13},
+        "kind": "case",
+        "alts":
+        [{"kind": "ctor",
+          "info":
+          {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+          "body":
+          {"x": {"idx": 6},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": true,
+           "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}},
+         {"kind": "ctor",
+          "info":
+          {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+          "body":
+          {"x": {"idx": 14},
+           "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+           "type": {"kind": "uint32"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 15},
+            "value":
+            {"kind": "fap",
+             "fn": "UInt32.ofNat",
+             "args": [{"kind": "var", "id": {"idx": 6}}]},
+            "type": {"kind": "uint32"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 16},
+             "value":
+             {"kind": "fap",
+              "fn": "UInt32.shiftLeft",
+              "args":
+              [{"kind": "var", "id": {"idx": 14}},
+               {"kind": "var", "id": {"idx": 15}}]},
+             "type": {"kind": "uint32"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 17},
+              "value":
+              {"kind": "fap",
+               "fn": "UInt32.land",
+               "args":
+               [{"kind": "var", "id": {"idx": 1}},
+                {"kind": "var", "id": {"idx": 16}}]},
+              "type": {"kind": "uint32"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 18},
+               "value":
+               {"kind": "fap",
+                "fn": "UInt32.decEq",
+                "args":
+                [{"kind": "var", "id": {"idx": 17}},
+                 {"kind": "var", "id": {"idx": 2}}]},
+               "type": {"kind": "uint8"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 18},
+                "kind": "case",
+                "alts":
+                [{"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Bool.false",
+                   "cidx": 0},
+                  "body":
+                  {"x": {"idx": 19},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "UInt32.shiftLeft",
+                    "args":
+                    [{"kind": "var", "id": {"idx": 3}},
+                     {"kind": "var", "id": {"idx": 15}}]},
+                   "type": {"kind": "uint32"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 20},
+                    "value":
+                    {"kind": "fap",
+                     "fn": "UInt32.xor",
+                     "args":
+                     [{"kind": "var", "id": {"idx": 5}},
+                      {"kind": "var", "id": {"idx": 19}}]},
+                    "type": {"kind": "uint32"},
+                    "kind": "vdecl",
+                    "body":
+                    {"kind": "jmp",
+                     "jp": {"idx": 12},
+                     "args": [{"kind": "var", "id": {"idx": 20}}]}}}},
+                 {"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Bool.true",
+                   "cidx": 1},
+                  "body":
+                  {"kind": "jmp",
+                   "jp": {"idx": 12},
+                   "args": [{"kind": "var", "id": {"idx": 5}}]}}]}}}}}}}]}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.storeGF._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.storeGF",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.instDiv._lam_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.inv",
+     "args": [{"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.mul",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 3}}]},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instAdd",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Mceliece.GF.instAdd._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.inv",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.sq",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.mul",
+      "args":
+      [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.sq",
+       "args": [{"kind": "var", "id": {"idx": 3}}]},
+      "type": {"kind": "uint16"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value":
+       {"kind": "fap",
+        "fn": "Mceliece.GF.sq",
+        "args": [{"kind": "var", "id": {"idx": 4}}]},
+       "type": {"kind": "uint16"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "value":
+        {"kind": "fap",
+         "fn": "Mceliece.GF.mul",
+         "args":
+         [{"kind": "var", "id": {"idx": 5}},
+          {"kind": "var", "id": {"idx": 3}}]},
+        "type": {"kind": "uint16"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value":
+         {"kind": "fap",
+          "fn": "Mceliece.GF.sq",
+          "args": [{"kind": "var", "id": {"idx": 6}}]},
+         "type": {"kind": "uint16"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"kind": "fap",
+           "fn": "Mceliece.GF.sq",
+           "args": [{"kind": "var", "id": {"idx": 7}}]},
+          "type": {"kind": "uint16"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 9},
+           "value":
+           {"kind": "fap",
+            "fn": "Mceliece.GF.sq",
+            "args": [{"kind": "var", "id": {"idx": 8}}]},
+           "type": {"kind": "uint16"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 10},
+            "value":
+            {"kind": "fap",
+             "fn": "Mceliece.GF.sq",
+             "args": [{"kind": "var", "id": {"idx": 9}}]},
+            "type": {"kind": "uint16"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 11},
+             "value":
+             {"kind": "fap",
+              "fn": "Mceliece.GF.mul",
+              "args":
+              [{"kind": "var", "id": {"idx": 10}},
+               {"kind": "var", "id": {"idx": 6}}]},
+             "type": {"kind": "uint16"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 12},
+              "value":
+              {"kind": "fap",
+               "fn": "Mceliece.GF.sq",
+               "args": [{"kind": "var", "id": {"idx": 11}}]},
+              "type": {"kind": "uint16"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 13},
+               "value":
+               {"kind": "fap",
+                "fn": "Mceliece.GF.sq",
+                "args": [{"kind": "var", "id": {"idx": 12}}]},
+               "type": {"kind": "uint16"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 14},
+                "value":
+                {"kind": "fap",
+                 "fn": "Mceliece.GF.mul",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 13}},
+                  {"kind": "var", "id": {"idx": 3}}]},
+                "type": {"kind": "uint16"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 15},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "Mceliece.GF.sq",
+                  "args": [{"kind": "var", "id": {"idx": 14}}]},
+                 "type": {"kind": "uint16"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 16},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "Mceliece.GF.mul",
+                   "args":
+                   [{"kind": "var", "id": {"idx": 15}},
+                    {"kind": "var", "id": {"idx": 1}}]},
+                  "type": {"kind": "uint16"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 17},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "Mceliece.GF.sq",
+                    "args": [{"kind": "var", "id": {"idx": 16}}]},
+                   "type": {"kind": "uint16"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"kind": "var", "id": {"idx": 17}},
+                    "kind": "ret"}}}}}}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Mceliece.GF.ofNat",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "UInt16.ofNat",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value": {"value": {"value": "4095", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn": "UInt16.land",
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+      "type": {"kind": "uint16"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.toString._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.toString",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_20",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_19",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_11",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.toNat",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "UInt16.toNat",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_3",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "tacticSeq", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instHashable._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "UInt16.toUInt64._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.mul",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "UInt16.toUInt32",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint32"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "UInt16.toUInt32",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint32"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+       "type": {"kind": "uint32"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 7},
+        "value": {"kind": "fap", "fn": "Mceliece.GF.mul._closed_0", "args": []},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 8},
+         "value":
+         {"kind": "fap",
+          "fn":
+          "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0._redArg",
+          "args":
+          [{"kind": "var", "id": {"idx": 4}},
+           {"kind": "var", "id": {"idx": 6}},
+           {"kind": "var", "id": {"idx": 3}},
+           {"kind": "var", "id": {"idx": 7}},
+           {"kind": "var", "id": {"idx": 6}},
+           {"kind": "var", "id": {"idx": 5}}]},
+         "type": {"kind": "uint32"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 7},
+          "persistent": true,
+          "n": 1,
+          "kind": "dec",
+          "checkRef": false,
+          "body":
+          {"x": {"idx": 9},
+           "value":
+           {"kind": "fap",
+            "fn": "Mceliece.GF.reduce",
+            "args": [{"kind": "var", "id": {"idx": 8}}]},
+           "type": {"kind": "uint16"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_14",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": " }", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.isZero._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isZero",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint8"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value": {"x": {"idx": 3}, "type": {"kind": "uint8"}, "kind": "box"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_19",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_18",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_13",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instBEq._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "UInt16.decEq._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Mceliece.loadGF",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Nat.add",
+      "args":
+      [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "ByteArray.size",
+       "args": [{"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value":
+       {"kind": "fap",
+        "fn": "Nat.decLt",
+        "args":
+        [{"kind": "var", "id": {"idx": 4}}, {"kind": "var", "id": {"idx": 5}}]},
+       "type": {"kind": "uint8"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "kind": "case",
+        "alts":
+        [{"kind": "ctor",
+          "info":
+          {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+          "body":
+          {"x": {"idx": 4},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": true,
+           "body":
+           {"x": {"idx": 7},
+            "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+            "type": {"kind": "uint16"},
+            "kind": "vdecl",
+            "body": {"x": {"kind": "var", "id": {"idx": 7}}, "kind": "ret"}}}},
+         {"kind": "ctor",
+          "info":
+          {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+          "body":
+          {"x": {"idx": 8},
+           "value":
+           {"kind": "fap",
+            "fn": "ByteArray.get!",
+            "args":
+            [{"kind": "var", "id": {"idx": 1}},
+             {"kind": "var", "id": {"idx": 2}}]},
+           "type": {"kind": "uint8"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 9},
+            "value":
+            {"kind": "fap",
+             "fn": "ByteArray.get!",
+             "args":
+             [{"kind": "var", "id": {"idx": 1}},
+              {"kind": "var", "id": {"idx": 4}}]},
+            "type": {"kind": "uint8"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 4},
+             "persistent": false,
+             "n": 1,
+             "kind": "dec",
+             "checkRef": true,
+             "body":
+             {"x": {"idx": 10},
+              "value":
+              {"kind": "fap",
+               "fn": "UInt8.toUInt16",
+               "args": [{"kind": "var", "id": {"idx": 9}}]},
+              "type": {"kind": "uint16"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 11},
+               "value": {"value": {"value": "8", "kind": "num"}, "kind": "lit"},
+               "type": {"kind": "uint16"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 12},
+                "value":
+                {"kind": "fap",
+                 "fn": "UInt16.shiftLeft",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 10}},
+                  {"kind": "var", "id": {"idx": 11}}]},
+                "type": {"kind": "uint16"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 13},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "UInt8.toUInt16",
+                  "args": [{"kind": "var", "id": {"idx": 8}}]},
+                 "type": {"kind": "uint16"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 14},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "UInt16.lor",
+                   "args":
+                   [{"kind": "var", "id": {"idx": 12}},
+                    {"kind": "var", "id": {"idx": 13}}]},
+                  "type": {"kind": "uint16"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 15},
+                   "value":
+                   {"value": {"value": "4095", "kind": "num"}, "kind": "lit"},
+                   "type": {"kind": "uint16"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 16},
+                    "value":
+                    {"kind": "fap",
+                     "fn": "UInt16.land",
+                     "args":
+                     [{"kind": "var", "id": {"idx": 14}},
+                      {"kind": "var", "id": {"idx": 15}}]},
+                    "type": {"kind": "uint16"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"kind": "var", "id": {"idx": 16}},
+                     "kind": "ret"}}}}}}}}}}}}]}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instToString",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap", "fn": "Mceliece.GF.instToString._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_16",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_15",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Int.ofNat",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [],
+   "name": "Mceliece.GF.zero",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.instDecidableEq",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "UInt16.decEq",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint32"}, "borrow": false}],
+   "name": "Mceliece.GF.reduce",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"value": {"value": "8372224", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint32"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "UInt32.land",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint32"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value": {"value": {"value": "9", "kind": "num"}, "kind": "lit"},
+      "type": {"kind": "uint32"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value":
+       {"kind": "fap",
+        "fn": "UInt32.shiftRight",
+        "args":
+        [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+       "type": {"kind": "uint32"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "value":
+        {"kind": "fap",
+         "fn": "UInt32.xor",
+         "args":
+         [{"kind": "var", "id": {"idx": 1}},
+          {"kind": "var", "id": {"idx": 5}}]},
+        "type": {"kind": "uint32"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value": {"value": {"value": "12", "kind": "num"}, "kind": "lit"},
+         "type": {"kind": "uint32"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"kind": "fap",
+           "fn": "UInt32.shiftRight",
+           "args":
+           [{"kind": "var", "id": {"idx": 3}},
+            {"kind": "var", "id": {"idx": 7}}]},
+          "type": {"kind": "uint32"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 9},
+           "value":
+           {"kind": "fap",
+            "fn": "UInt32.xor",
+            "args":
+            [{"kind": "var", "id": {"idx": 6}},
+             {"kind": "var", "id": {"idx": 8}}]},
+           "type": {"kind": "uint32"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 10},
+            "value":
+            {"value": {"value": "12288", "kind": "num"}, "kind": "lit"},
+            "type": {"kind": "uint32"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 11},
+             "value":
+             {"kind": "fap",
+              "fn": "UInt32.land",
+              "args":
+              [{"kind": "var", "id": {"idx": 9}},
+               {"kind": "var", "id": {"idx": 10}}]},
+             "type": {"kind": "uint32"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 12},
+              "value":
+              {"kind": "fap",
+               "fn": "UInt32.shiftRight",
+               "args":
+               [{"kind": "var", "id": {"idx": 11}},
+                {"kind": "var", "id": {"idx": 4}}]},
+              "type": {"kind": "uint32"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 13},
+               "value":
+               {"kind": "fap",
+                "fn": "UInt32.xor",
+                "args":
+                [{"kind": "var", "id": {"idx": 9}},
+                 {"kind": "var", "id": {"idx": 12}}]},
+               "type": {"kind": "uint32"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 14},
+                "value":
+                {"kind": "fap",
+                 "fn": "UInt32.shiftRight",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 11}},
+                  {"kind": "var", "id": {"idx": 7}}]},
+                "type": {"kind": "uint32"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 15},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "UInt32.xor",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 13}},
+                   {"kind": "var", "id": {"idx": 14}}]},
+                 "type": {"kind": "uint32"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 16},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "UInt32.toUInt16",
+                   "args": [{"kind": "var", "id": {"idx": 15}}]},
+                  "type": {"kind": "uint16"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 17},
+                   "value":
+                   {"value": {"value": "4095", "kind": "num"}, "kind": "lit"},
+                   "type": {"kind": "uint16"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 18},
+                    "value":
+                    {"kind": "fap",
+                     "fn": "UInt16.land",
+                     "args":
+                     [{"kind": "var", "id": {"idx": 16}},
+                      {"kind": "var", "id": {"idx": 17}}]},
+                    "type": {"kind": "uint16"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"kind": "var", "id": {"idx": 18}},
+                     "kind": "ret"}}}}}}}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Mceliece.instReprGF._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.toString._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "0x", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 8}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 9},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint32"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 10},
+      "value": {"x": {"idx": 2}, "kind": "unbox"},
+      "type": {"kind": "uint32"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 2},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 11},
+        "value": {"x": {"idx": 3}, "kind": "unbox"},
+        "type": {"kind": "uint32"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 3},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 12},
+          "value": {"x": {"idx": 5}, "kind": "unbox"},
+          "type": {"kind": "uint32"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 5},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": true,
+           "body":
+           {"x": {"idx": 13},
+            "value":
+            {"kind": "fap",
+             "fn":
+             "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0",
+             "args":
+             [{"kind": "var", "id": {"idx": 9}},
+              {"kind": "var", "id": {"idx": 10}},
+              {"kind": "var", "id": {"idx": 11}},
+              {"kind": "var", "id": {"idx": 4}},
+              {"kind": "var", "id": {"idx": 12}},
+              {"kind": "var", "id": {"idx": 6}},
+              {"kind": "var", "id": {"idx": 7}},
+              {"kind": "var", "id": {"idx": 8}}]},
+            "type": {"kind": "uint32"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 4},
+             "persistent": false,
+             "n": 1,
+             "kind": "dec",
+             "checkRef": false,
+             "body":
+             {"x": {"idx": 14},
+              "value":
+              {"x": {"idx": 13}, "type": {"kind": "uint32"}, "kind": "box"},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"kind": "var", "id": {"idx": 14}},
+               "kind": "ret"}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "{ ", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.fieldSize._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "12", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.shiftLeft",
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instHXor",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Mceliece.GF.instAdd._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_12",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_10",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Lean.mkAtom",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_26",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_25",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_4",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [],
+   "name": "Mceliece.gfMask",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "4095", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instCommMulMonoid._closed_2",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.instCommMulMonoid._closed_1",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.instCommMulMonoid._closed_0",
+      "args": []},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap", "fn": "Mceliece.GF.instMul._closed_0", "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value": {"x": {"idx": 2}, "type": {"kind": "uint16"}, "kind": "box"},
+       "type": {"kind": "tobject"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "ctor",
+         "info":
+         {"usize": 0,
+          "ssize": 0,
+          "size": 3,
+          "name": "CommMulMonoid.mk",
+          "cidx": 0},
+         "args":
+         [{"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Mceliece.GF.bit",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"value": {"value": "12", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Nat.decLt",
+      "args":
+      [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+     "type": {"kind": "uint8"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "kind": "case",
+      "alts":
+      [{"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.false", "cidx": 0},
+        "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}},
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 0, "name": "Bool.true", "cidx": 1},
+        "body":
+        {"x": {"idx": 5},
+         "value":
+         {"kind": "fap",
+          "fn": "UInt16.ofNat",
+          "args": [{"kind": "var", "id": {"idx": 2}}]},
+         "type": {"kind": "uint16"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 6},
+          "value":
+          {"kind": "fap",
+           "fn": "UInt16.shiftRight",
+           "args":
+           [{"kind": "var", "id": {"idx": 1}},
+            {"kind": "var", "id": {"idx": 5}}]},
+          "type": {"kind": "uint16"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 7},
+           "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+           "type": {"kind": "uint16"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 8},
+            "value":
+            {"kind": "fap",
+             "fn": "UInt16.land",
+             "args":
+             [{"kind": "var", "id": {"idx": 6}},
+              {"kind": "var", "id": {"idx": 7}}]},
+            "type": {"kind": "uint16"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 9},
+             "value":
+             {"kind": "fap",
+              "fn": "UInt16.decEq",
+              "args":
+              [{"kind": "var", "id": {"idx": 8}},
+               {"kind": "var", "id": {"idx": 7}}]},
+             "type": {"kind": "uint8"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}}}}}}]}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instCommMulMonoid",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.instCommMulMonoid._closed_2",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.add._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value": {"x": {"idx": 2}, "kind": "unbox"},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.add",
+       "args":
+       [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "uint16"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value": {"x": {"idx": 5}, "type": {"kind": "uint16"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Mceliece.GF.instOfNat",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.ofNat",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.sq",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "UInt16.toUInt32",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint32"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value": {"value": {"value": "8", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "uint32"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn": "UInt32.shiftLeft",
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+      "type": {"kind": "uint32"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value":
+       {"kind": "fap",
+        "fn": "UInt32.lor",
+        "args":
+        [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 4}}]},
+       "type": {"kind": "uint32"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "value": {"value": {"value": "16711935", "kind": "num"}, "kind": "lit"},
+        "type": {"kind": "uint32"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value":
+         {"kind": "fap",
+          "fn": "UInt32.land",
+          "args":
+          [{"kind": "var", "id": {"idx": 5}},
+           {"kind": "var", "id": {"idx": 6}}]},
+         "type": {"kind": "uint32"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value": {"value": {"value": "4", "kind": "num"}, "kind": "lit"},
+          "type": {"kind": "uint32"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 9},
+           "value":
+           {"kind": "fap",
+            "fn": "UInt32.shiftLeft",
+            "args":
+            [{"kind": "var", "id": {"idx": 7}},
+             {"kind": "var", "id": {"idx": 8}}]},
+           "type": {"kind": "uint32"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 10},
+            "value":
+            {"kind": "fap",
+             "fn": "UInt32.lor",
+             "args":
+             [{"kind": "var", "id": {"idx": 7}},
+              {"kind": "var", "id": {"idx": 9}}]},
+            "type": {"kind": "uint32"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 11},
+             "value":
+             {"value": {"value": "252645135", "kind": "num"}, "kind": "lit"},
+             "type": {"kind": "uint32"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 12},
+              "value":
+              {"kind": "fap",
+               "fn": "UInt32.land",
+               "args":
+               [{"kind": "var", "id": {"idx": 10}},
+                {"kind": "var", "id": {"idx": 11}}]},
+              "type": {"kind": "uint32"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 13},
+               "value": {"value": {"value": "2", "kind": "num"}, "kind": "lit"},
+               "type": {"kind": "uint32"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 14},
+                "value":
+                {"kind": "fap",
+                 "fn": "UInt32.shiftLeft",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 12}},
+                  {"kind": "var", "id": {"idx": 13}}]},
+                "type": {"kind": "uint32"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 15},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "UInt32.lor",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 12}},
+                   {"kind": "var", "id": {"idx": 14}}]},
+                 "type": {"kind": "uint32"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 16},
+                  "value":
+                  {"value": {"value": "858993459", "kind": "num"},
+                   "kind": "lit"},
+                  "type": {"kind": "uint32"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 17},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "UInt32.land",
+                    "args":
+                    [{"kind": "var", "id": {"idx": 15}},
+                     {"kind": "var", "id": {"idx": 16}}]},
+                   "type": {"kind": "uint32"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 18},
+                    "value":
+                    {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+                    "type": {"kind": "uint32"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 19},
+                     "value":
+                     {"kind": "fap",
+                      "fn": "UInt32.shiftLeft",
+                      "args":
+                      [{"kind": "var", "id": {"idx": 17}},
+                       {"kind": "var", "id": {"idx": 18}}]},
+                     "type": {"kind": "uint32"},
+                     "kind": "vdecl",
+                     "body":
+                     {"x": {"idx": 20},
+                      "value":
+                      {"kind": "fap",
+                       "fn": "UInt32.lor",
+                       "args":
+                       [{"kind": "var", "id": {"idx": 17}},
+                        {"kind": "var", "id": {"idx": 19}}]},
+                      "type": {"kind": "uint32"},
+                      "kind": "vdecl",
+                      "body":
+                      {"x": {"idx": 21},
+                       "value":
+                       {"value": {"value": "1431655765", "kind": "num"},
+                        "kind": "lit"},
+                       "type": {"kind": "uint32"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"idx": 22},
+                        "value":
+                        {"kind": "fap",
+                         "fn": "UInt32.land",
+                         "args":
+                         [{"kind": "var", "id": {"idx": 20}},
+                          {"kind": "var", "id": {"idx": 21}}]},
+                        "type": {"kind": "uint32"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 23},
+                         "value":
+                         {"kind": "fap",
+                          "fn": "Mceliece.GF.reduce",
+                          "args": [{"kind": "var", "id": {"idx": 22}}]},
+                         "type": {"kind": "uint16"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"kind": "var", "id": {"idx": 23}},
+                          "kind": "ret"}}}}}}}}}}}}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_8",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "null", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.instReprGF.repr._redArg",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_5",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.instReprGF.repr._redArg._closed_6",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.instReprGF.repr._redArg._closed_7",
+       "args": []},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value":
+       {"kind": "fap",
+        "fn": "UInt16.toNat",
+        "args": [{"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "value":
+        {"kind": "fap",
+         "fn": "Nat.reprFast",
+         "args": [{"kind": "var", "id": {"idx": 5}}]},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value":
+         {"kind": "ctor",
+          "info":
+          {"usize": 0,
+           "ssize": 0,
+           "size": 1,
+           "name": "Std.Format.text",
+           "cidx": 3},
+          "args": [{"kind": "var", "id": {"idx": 6}}]},
+         "type": {"kind": "object"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"kind": "ctor",
+           "info":
+           {"usize": 0,
+            "ssize": 0,
+            "size": 2,
+            "name": "Std.Format.nest",
+            "cidx": 4},
+           "args":
+           [{"kind": "var", "id": {"idx": 4}},
+            {"kind": "var", "id": {"idx": 7}}]},
+          "type": {"kind": "object"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 9},
+           "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+           "type": {"kind": "uint8"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 10},
+            "value":
+            {"kind": "ctor",
+             "info":
+             {"usize": 0,
+              "ssize": 1,
+              "size": 1,
+              "name": "Std.Format.group",
+              "cidx": 6},
+             "args": [{"kind": "var", "id": {"idx": 8}}]},
+            "type": {"kind": "object"},
+            "kind": "vdecl",
+            "body":
+            {"y": {"idx": 9},
+             "x": {"idx": 10},
+             "type": {"kind": "uint8"},
+             "offset": 0,
+             "n": 1,
+             "kind": "sset",
+             "body":
+             {"x": {"idx": 11},
+              "value":
+              {"kind": "ctor",
+               "info":
+               {"usize": 0,
+                "ssize": 0,
+                "size": 2,
+                "name": "Std.Format.append",
+                "cidx": 5},
+               "args":
+               [{"kind": "var", "id": {"idx": 3}},
+                {"kind": "var", "id": {"idx": 10}}]},
+              "type": {"kind": "object"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 12},
+               "value":
+               {"kind": "fap",
+                "fn": "Mceliece.instReprGF.repr._redArg._closed_9",
+                "args": []},
+               "type": {"kind": "tobject"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 13},
+                "value":
+                {"kind": "ctor",
+                 "info":
+                 {"usize": 0,
+                  "ssize": 0,
+                  "size": 2,
+                  "name": "Std.Format.append",
+                  "cidx": 5},
+                 "args":
+                 [{"kind": "var", "id": {"idx": 11}},
+                  {"kind": "var", "id": {"idx": 12}}]},
+                "type": {"kind": "object"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 14},
+                 "value":
+                 {"kind": "ctor",
+                  "info":
+                  {"usize": 0,
+                   "ssize": 0,
+                   "size": 0,
+                   "name": "Std.Format.line",
+                   "cidx": 1},
+                  "args": []},
+                 "type": {"kind": "tagged"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 15},
+                  "value":
+                  {"kind": "ctor",
+                   "info":
+                   {"usize": 0,
+                    "ssize": 0,
+                    "size": 2,
+                    "name": "Std.Format.append",
+                    "cidx": 5},
+                   "args":
+                   [{"kind": "var", "id": {"idx": 13}},
+                    {"kind": "var", "id": {"idx": 14}}]},
+                  "type": {"kind": "object"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 16},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "Mceliece.instReprGF.repr._redArg._closed_11",
+                    "args": []},
+                   "type": {"kind": "tobject"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 17},
+                    "value":
+                    {"kind": "ctor",
+                     "info":
+                     {"usize": 0,
+                      "ssize": 0,
+                      "size": 2,
+                      "name": "Std.Format.append",
+                      "cidx": 5},
+                     "args":
+                     [{"kind": "var", "id": {"idx": 15}},
+                      {"kind": "var", "id": {"idx": 16}}]},
+                    "type": {"kind": "object"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 18},
+                     "value":
+                     {"kind": "ctor",
+                      "info":
+                      {"usize": 0,
+                       "ssize": 0,
+                       "size": 2,
+                       "name": "Std.Format.append",
+                       "cidx": 5},
+                      "args":
+                      [{"kind": "var", "id": {"idx": 17}},
+                       {"kind": "var", "id": {"idx": 2}}]},
+                     "type": {"kind": "object"},
+                     "kind": "vdecl",
+                     "body":
+                     {"x": {"idx": 19},
+                      "value":
+                      {"kind": "fap",
+                       "fn": "Mceliece.instReprGF.repr._redArg._closed_13",
+                       "args": []},
+                      "type": {"kind": "tobject"},
+                      "kind": "vdecl",
+                      "body":
+                      {"x": {"idx": 20},
+                       "value":
+                       {"kind": "ctor",
+                        "info":
+                        {"usize": 0,
+                         "ssize": 0,
+                         "size": 2,
+                         "name": "Std.Format.append",
+                         "cidx": 5},
+                        "args":
+                        [{"kind": "var", "id": {"idx": 18}},
+                         {"kind": "var", "id": {"idx": 19}}]},
+                       "type": {"kind": "object"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"idx": 21},
+                        "value":
+                        {"kind": "fap",
+                         "fn": "Mceliece.instReprGF.repr._redArg._closed_16",
+                         "args": []},
+                        "type": {"kind": "tobject"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 22},
+                         "value":
+                         {"kind": "fap",
+                          "fn": "Mceliece.instReprGF.repr._redArg._closed_17",
+                          "args": []},
+                         "type": {"kind": "tobject"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 23},
+                          "value":
+                          {"kind": "ctor",
+                           "info":
+                           {"usize": 0,
+                            "ssize": 0,
+                            "size": 2,
+                            "name": "Std.Format.append",
+                            "cidx": 5},
+                           "args":
+                           [{"kind": "var", "id": {"idx": 22}},
+                            {"kind": "var", "id": {"idx": 20}}]},
+                          "type": {"kind": "object"},
+                          "kind": "vdecl",
+                          "body":
+                          {"x": {"idx": 24},
+                           "value":
+                           {"kind": "fap",
+                            "fn": "Mceliece.instReprGF.repr._redArg._closed_18",
+                            "args": []},
+                           "type": {"kind": "tobject"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"idx": 25},
+                            "value":
+                            {"kind": "ctor",
+                             "info":
+                             {"usize": 0,
+                              "ssize": 0,
+                              "size": 2,
+                              "name": "Std.Format.append",
+                              "cidx": 5},
+                             "args":
+                             [{"kind": "var", "id": {"idx": 23}},
+                              {"kind": "var", "id": {"idx": 24}}]},
+                            "type": {"kind": "object"},
+                            "kind": "vdecl",
+                            "body":
+                            {"x": {"idx": 26},
+                             "value":
+                             {"kind": "ctor",
+                              "info":
+                              {"usize": 0,
+                               "ssize": 0,
+                               "size": 2,
+                               "name": "Std.Format.nest",
+                               "cidx": 4},
+                              "args":
+                              [{"kind": "var", "id": {"idx": 21}},
+                               {"kind": "var", "id": {"idx": 25}}]},
+                             "type": {"kind": "object"},
+                             "kind": "vdecl",
+                             "body":
+                             {"x": {"idx": 27},
+                              "value":
+                              {"kind": "ctor",
+                               "info":
+                               {"usize": 0,
+                                "ssize": 1,
+                                "size": 1,
+                                "name": "Std.Format.group",
+                                "cidx": 6},
+                               "args": [{"kind": "var", "id": {"idx": 26}}]},
+                              "type": {"kind": "object"},
+                              "kind": "vdecl",
+                              "body":
+                              {"y": {"idx": 9},
+                               "x": {"idx": 27},
+                               "type": {"kind": "uint8"},
+                               "offset": 0,
+                               "n": 1,
+                               "kind": "sset",
+                               "body":
+                               {"x": {"kind": "var", "id": {"idx": 27}},
+                                "kind": "ret"}}}}}}}}}}}}}}}}}}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_13",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_12",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.instDecidableEq._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value": {"x": {"idx": 2}, "kind": "unbox"},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.instDecidableEq",
+       "args":
+       [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "uint8"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value": {"x": {"idx": 5}, "type": {"kind": "uint8"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "Lean", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.mul._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value": {"x": {"idx": 2}, "kind": "unbox"},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.mul",
+       "args":
+       [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "uint16"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value": {"x": {"idx": 5}, "type": {"kind": "uint16"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.pk_ncols",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "1952", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 5}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 7},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint32"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 8},
+      "value": {"x": {"idx": 2}, "kind": "unbox"},
+      "type": {"kind": "uint32"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 2},
+       "persistent": false,
+       "n": 1,
+       "kind": "dec",
+       "checkRef": true,
+       "body":
+       {"x": {"idx": 9},
+        "value": {"x": {"idx": 3}, "kind": "unbox"},
+        "type": {"kind": "uint32"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 3},
+         "persistent": false,
+         "n": 1,
+         "kind": "dec",
+         "checkRef": true,
+         "body":
+         {"x": {"idx": 10},
+          "value": {"x": {"idx": 5}, "kind": "unbox"},
+          "type": {"kind": "uint32"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 5},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": true,
+           "body":
+           {"x": {"idx": 11},
+            "value":
+            {"kind": "fap",
+             "fn":
+             "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0._redArg",
+             "args":
+             [{"kind": "var", "id": {"idx": 7}},
+              {"kind": "var", "id": {"idx": 8}},
+              {"kind": "var", "id": {"idx": 9}},
+              {"kind": "var", "id": {"idx": 4}},
+              {"kind": "var", "id": {"idx": 10}},
+              {"kind": "var", "id": {"idx": 6}}]},
+            "type": {"kind": "uint32"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 4},
+             "persistent": false,
+             "n": 1,
+             "kind": "dec",
+             "checkRef": false,
+             "body":
+             {"x": {"idx": 12},
+              "value":
+              {"x": {"idx": 11}, "type": {"kind": "uint32"}, "kind": "box"},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"kind": "var", "id": {"idx": 12}},
+               "kind": "ret"}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_11",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_10",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 1, "name": "Std.Format.text", "cidx": 3},
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.toString",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"value": {"value": "16", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "UInt16.toNat",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn": "Nat.toDigits",
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 3}}]},
+      "type": {"kind": "tobject"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value":
+       {"kind": "fap", "fn": "Mceliece.GF.toString._closed_0", "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "value": {"value": {"value": "3", "kind": "num"}, "kind": "lit"},
+        "type": {"kind": "tagged"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value":
+         {"kind": "fap",
+          "fn": "List.lengthTR._redArg",
+          "args": [{"kind": "var", "id": {"idx": 4}}]},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"kind": "fap",
+           "fn": "Nat.sub",
+           "args":
+           [{"kind": "var", "id": {"idx": 6}},
+            {"kind": "var", "id": {"idx": 7}}]},
+          "type": {"kind": "tobject"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 7},
+           "persistent": false,
+           "n": 1,
+           "kind": "dec",
+           "checkRef": true,
+           "body":
+           {"x": {"idx": 9},
+            "value":
+            {"kind": "fap",
+             "fn": "Mceliece.GF.toString._boxed_const_1",
+             "args": []},
+            "type": {"kind": "tobject"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 10},
+             "value":
+             {"kind": "fap",
+              "fn": "List.replicateTR._redArg",
+              "args":
+              [{"kind": "var", "id": {"idx": 8}},
+               {"kind": "var", "id": {"idx": 9}}]},
+             "type": {"kind": "tobject"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 11},
+              "value":
+              {"kind": "fap",
+               "fn": "List.appendTR._redArg",
+               "args":
+               [{"kind": "var", "id": {"idx": 10}},
+                {"kind": "var", "id": {"idx": 4}}]},
+              "type": {"kind": "tobject"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 12},
+               "value":
+               {"kind": "fap",
+                "fn": "String.ofList",
+                "args": [{"kind": "var", "id": {"idx": 11}}]},
+               "type": {"kind": "object"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 13},
+                "value":
+                {"kind": "fap",
+                 "fn": "String.append",
+                 "args":
+                 [{"kind": "var", "id": {"idx": 5}},
+                  {"kind": "var", "id": {"idx": 12}}]},
+                "type": {"kind": "object"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 12},
+                 "persistent": false,
+                 "n": 1,
+                 "kind": "dec",
+                 "checkRef": false,
+                 "body":
+                 {"x": {"kind": "var", "id": {"idx": 13}},
+                  "kind": "ret"}}}}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_15",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_14",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_2",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.isValid._autoParam._closed_1",
+       "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "fap",
+        "fn": "Mceliece.GF.isValid._autoParam._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "fap",
+         "fn": "Lean.Name.mkStr4",
+         "args":
+         [{"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_18",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_17",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_15",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.sq._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.sq",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value": {"x": {"idx": 3}, "type": {"kind": "uint16"}, "kind": "box"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.toString._boxed_const_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "48", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint32"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"x": {"idx": 1}, "type": {"kind": "uint32"}, "kind": "box"},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_15",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_0",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "String.Internal.length",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 1},
+      "persistent": true,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_11",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_10",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_2",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.isValid._autoParam._closed_1",
+       "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "fap",
+        "fn": "Mceliece.GF.isValid._autoParam._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "fap",
+         "fn": "Lean.Name.mkStr4",
+         "args":
+         [{"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_4",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": " := ", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_14",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "optConfig", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.instDiv._lam_0._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value": {"x": {"idx": 2}, "kind": "unbox"},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 5},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.instDiv._lam_0",
+       "args":
+       [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+      "type": {"kind": "uint16"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 6},
+       "value": {"x": {"idx": 5}, "type": {"kind": "uint16"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 6}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_9",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_8",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Lean.Name.mkStr1",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.fieldSize",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Mceliece.fieldSize._closed_0", "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_2",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "Tactic", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instToString._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Mceliece.GF.toString._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [],
+   "name": "Mceliece.GF.instCommMulMonoid._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.ofNat",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_13",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_12",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 1, "name": "Std.Format.text", "cidx": 3},
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_18",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_14",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 1, "name": "Std.Format.text", "cidx": 3},
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_5",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_4",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 1, "name": "Std.Format.text", "cidx": 3},
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_23",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_22",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_8",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": ",", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint8"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.isZero",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "UInt16.decEq",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint8"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_6",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"value": {"value": "tacticSeq1Indented", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instMul._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Mceliece.GF.mul._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.inv._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.inv",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value": {"x": {"idx": 3}, "type": {"kind": "uint16"}, "kind": "box"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "val", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": true}],
+   "name": "Mceliece.instReprGF.repr",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_17",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_16",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.codeN",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "2000", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.instReprGF.repr._redArg._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.instReprGF.repr._redArg",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_3",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_2",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 0, "name": "Std.Format.nil", "cidx": 0},
+      "args": []},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 2,
+        "name": "Std.Format.append",
+        "cidx": 5},
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_26",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_17",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_0",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 1, "name": "Std.Format.text", "cidx": 3},
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_16",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_5",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_9",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_9",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_8",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 1, "name": "Std.Format.text", "cidx": 3},
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "pap", "fn": "Mceliece.instReprGF.repr._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instAdd._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "pap", "fn": "Mceliece.GF.add._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Mceliece.GF.reduce._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint32"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.reduce",
+       "args": [{"kind": "var", "id": {"idx": 2}}]},
+      "type": {"kind": "uint16"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value": {"x": {"idx": 3}, "type": {"kind": "uint16"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instDiv",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "pap", "fn": "Mceliece.GF.instDiv._lam_0._boxed", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Mceliece.instReprGF.repr._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 4},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.instReprGF.repr",
+      "args":
+      [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 2},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": true,
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [],
+   "name": "Mceliece.GF.one",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint32"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint32"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "uint32"}, "borrow": false},
+    {"x": {"idx": 3}, "type": {"kind": "uint32"}, "borrow": false},
+    {"x": {"idx": 4}, "type": {"kind": "object"}, "borrow": true},
+    {"x": {"idx": 5}, "type": {"kind": "uint32"}, "borrow": false},
+    {"x": {"idx": 6}, "type": {"kind": "tobject"}, "borrow": false},
+    {"x": {"idx": 7}, "type": {"kind": "erased"}, "borrow": false},
+    {"x": {"idx": 8}, "type": {"kind": "erased"}, "borrow": false}],
+   "name":
+   "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 9},
+    "value":
+    {"kind": "fap",
+     "fn":
+     "_private.Init.Data.Range.Basic.0.Std.Range.forIn'.loop._at_.Mceliece.GF.mul.spec_0._redArg",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}},
+      {"kind": "var", "id": {"idx": 2}},
+      {"kind": "var", "id": {"idx": 3}},
+      {"kind": "var", "id": {"idx": 4}},
+      {"kind": "var", "id": {"idx": 5}},
+      {"kind": "var", "id": {"idx": 6}}]},
+    "type": {"kind": "uint32"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 9}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_24",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_23",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_7",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.mul._closed_0",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "1", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value": {"value": {"value": "12", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "tagged"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0, "ssize": 0, "size": 3, "name": "Std.Range.mk", "cidx": 0},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_2",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_1",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "ctor",
+      "info":
+      {"usize": 0, "ssize": 0, "size": 1, "name": "Std.Format.text", "cidx": 3},
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_12",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "_", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_1",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "Parser", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.bitrev",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"value": {"value": "255", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "UInt16.land",
+      "args":
+      [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value": {"value": {"value": "8", "kind": "num"}, "kind": "lit"},
+      "type": {"kind": "uint16"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value":
+       {"kind": "fap",
+        "fn": "UInt16.shiftLeft",
+        "args":
+        [{"kind": "var", "id": {"idx": 3}}, {"kind": "var", "id": {"idx": 4}}]},
+       "type": {"kind": "uint16"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "value": {"value": {"value": "65280", "kind": "num"}, "kind": "lit"},
+        "type": {"kind": "uint16"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value":
+         {"kind": "fap",
+          "fn": "UInt16.land",
+          "args":
+          [{"kind": "var", "id": {"idx": 1}},
+           {"kind": "var", "id": {"idx": 6}}]},
+         "type": {"kind": "uint16"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"kind": "fap",
+           "fn": "UInt16.shiftRight",
+           "args":
+           [{"kind": "var", "id": {"idx": 7}},
+            {"kind": "var", "id": {"idx": 4}}]},
+          "type": {"kind": "uint16"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 9},
+           "value":
+           {"kind": "fap",
+            "fn": "UInt16.lor",
+            "args":
+            [{"kind": "var", "id": {"idx": 5}},
+             {"kind": "var", "id": {"idx": 8}}]},
+           "type": {"kind": "uint16"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 10},
+            "value": {"value": {"value": "3855", "kind": "num"}, "kind": "lit"},
+            "type": {"kind": "uint16"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"idx": 11},
+             "value":
+             {"kind": "fap",
+              "fn": "UInt16.land",
+              "args":
+              [{"kind": "var", "id": {"idx": 9}},
+               {"kind": "var", "id": {"idx": 10}}]},
+             "type": {"kind": "uint16"},
+             "kind": "vdecl",
+             "body":
+             {"x": {"idx": 12},
+              "value": {"value": {"value": "4", "kind": "num"}, "kind": "lit"},
+              "type": {"kind": "uint16"},
+              "kind": "vdecl",
+              "body":
+              {"x": {"idx": 13},
+               "value":
+               {"kind": "fap",
+                "fn": "UInt16.shiftLeft",
+                "args":
+                [{"kind": "var", "id": {"idx": 11}},
+                 {"kind": "var", "id": {"idx": 12}}]},
+               "type": {"kind": "uint16"},
+               "kind": "vdecl",
+               "body":
+               {"x": {"idx": 14},
+                "value":
+                {"value": {"value": "61680", "kind": "num"}, "kind": "lit"},
+                "type": {"kind": "uint16"},
+                "kind": "vdecl",
+                "body":
+                {"x": {"idx": 15},
+                 "value":
+                 {"kind": "fap",
+                  "fn": "UInt16.land",
+                  "args":
+                  [{"kind": "var", "id": {"idx": 9}},
+                   {"kind": "var", "id": {"idx": 14}}]},
+                 "type": {"kind": "uint16"},
+                 "kind": "vdecl",
+                 "body":
+                 {"x": {"idx": 16},
+                  "value":
+                  {"kind": "fap",
+                   "fn": "UInt16.shiftRight",
+                   "args":
+                   [{"kind": "var", "id": {"idx": 15}},
+                    {"kind": "var", "id": {"idx": 12}}]},
+                  "type": {"kind": "uint16"},
+                  "kind": "vdecl",
+                  "body":
+                  {"x": {"idx": 17},
+                   "value":
+                   {"kind": "fap",
+                    "fn": "UInt16.lor",
+                    "args":
+                    [{"kind": "var", "id": {"idx": 13}},
+                     {"kind": "var", "id": {"idx": 16}}]},
+                   "type": {"kind": "uint16"},
+                   "kind": "vdecl",
+                   "body":
+                   {"x": {"idx": 18},
+                    "value":
+                    {"value": {"value": "13107", "kind": "num"}, "kind": "lit"},
+                    "type": {"kind": "uint16"},
+                    "kind": "vdecl",
+                    "body":
+                    {"x": {"idx": 19},
+                     "value":
+                     {"kind": "fap",
+                      "fn": "UInt16.land",
+                      "args":
+                      [{"kind": "var", "id": {"idx": 17}},
+                       {"kind": "var", "id": {"idx": 18}}]},
+                     "type": {"kind": "uint16"},
+                     "kind": "vdecl",
+                     "body":
+                     {"x": {"idx": 20},
+                      "value":
+                      {"value": {"value": "2", "kind": "num"}, "kind": "lit"},
+                      "type": {"kind": "uint16"},
+                      "kind": "vdecl",
+                      "body":
+                      {"x": {"idx": 21},
+                       "value":
+                       {"kind": "fap",
+                        "fn": "UInt16.shiftLeft",
+                        "args":
+                        [{"kind": "var", "id": {"idx": 19}},
+                         {"kind": "var", "id": {"idx": 20}}]},
+                       "type": {"kind": "uint16"},
+                       "kind": "vdecl",
+                       "body":
+                       {"x": {"idx": 22},
+                        "value":
+                        {"value": {"value": "52428", "kind": "num"},
+                         "kind": "lit"},
+                        "type": {"kind": "uint16"},
+                        "kind": "vdecl",
+                        "body":
+                        {"x": {"idx": 23},
+                         "value":
+                         {"kind": "fap",
+                          "fn": "UInt16.land",
+                          "args":
+                          [{"kind": "var", "id": {"idx": 17}},
+                           {"kind": "var", "id": {"idx": 22}}]},
+                         "type": {"kind": "uint16"},
+                         "kind": "vdecl",
+                         "body":
+                         {"x": {"idx": 24},
+                          "value":
+                          {"kind": "fap",
+                           "fn": "UInt16.shiftRight",
+                           "args":
+                           [{"kind": "var", "id": {"idx": 23}},
+                            {"kind": "var", "id": {"idx": 20}}]},
+                          "type": {"kind": "uint16"},
+                          "kind": "vdecl",
+                          "body":
+                          {"x": {"idx": 25},
+                           "value":
+                           {"kind": "fap",
+                            "fn": "UInt16.lor",
+                            "args":
+                            [{"kind": "var", "id": {"idx": 21}},
+                             {"kind": "var", "id": {"idx": 24}}]},
+                           "type": {"kind": "uint16"},
+                           "kind": "vdecl",
+                           "body":
+                           {"x": {"idx": 26},
+                            "value":
+                            {"value": {"value": "21845", "kind": "num"},
+                             "kind": "lit"},
+                            "type": {"kind": "uint16"},
+                            "kind": "vdecl",
+                            "body":
+                            {"x": {"idx": 27},
+                             "value":
+                             {"kind": "fap",
+                              "fn": "UInt16.land",
+                              "args":
+                              [{"kind": "var", "id": {"idx": 25}},
+                               {"kind": "var", "id": {"idx": 26}}]},
+                             "type": {"kind": "uint16"},
+                             "kind": "vdecl",
+                             "body":
+                             {"x": {"idx": 28},
+                              "value":
+                              {"value": {"value": "1", "kind": "num"},
+                               "kind": "lit"},
+                              "type": {"kind": "uint16"},
+                              "kind": "vdecl",
+                              "body":
+                              {"x": {"idx": 29},
+                               "value":
+                               {"kind": "fap",
+                                "fn": "UInt16.shiftLeft",
+                                "args":
+                                [{"kind": "var", "id": {"idx": 27}},
+                                 {"kind": "var", "id": {"idx": 28}}]},
+                               "type": {"kind": "uint16"},
+                               "kind": "vdecl",
+                               "body":
+                               {"x": {"idx": 30},
+                                "value":
+                                {"value": {"value": "43690", "kind": "num"},
+                                 "kind": "lit"},
+                                "type": {"kind": "uint16"},
+                                "kind": "vdecl",
+                                "body":
+                                {"x": {"idx": 31},
+                                 "value":
+                                 {"kind": "fap",
+                                  "fn": "UInt16.land",
+                                  "args":
+                                  [{"kind": "var", "id": {"idx": 25}},
+                                   {"kind": "var", "id": {"idx": 30}}]},
+                                 "type": {"kind": "uint16"},
+                                 "kind": "vdecl",
+                                 "body":
+                                 {"x": {"idx": 32},
+                                  "value":
+                                  {"kind": "fap",
+                                   "fn": "UInt16.shiftRight",
+                                   "args":
+                                   [{"kind": "var", "id": {"idx": 31}},
+                                    {"kind": "var", "id": {"idx": 28}}]},
+                                  "type": {"kind": "uint16"},
+                                  "kind": "vdecl",
+                                  "body":
+                                  {"x": {"idx": 33},
+                                   "value":
+                                   {"kind": "fap",
+                                    "fn": "UInt16.lor",
+                                    "args":
+                                    [{"kind": "var", "id": {"idx": 29}},
+                                     {"kind": "var", "id": {"idx": 32}}]},
+                                   "type": {"kind": "uint16"},
+                                   "kind": "vdecl",
+                                   "body":
+                                   {"x": {"idx": 34},
+                                    "value":
+                                    {"kind": "fap",
+                                     "fn": "UInt16.shiftRight",
+                                     "args":
+                                     [{"kind": "var", "id": {"idx": 33}},
+                                      {"kind": "var", "id": {"idx": 12}}]},
+                                    "type": {"kind": "uint16"},
+                                    "kind": "vdecl",
+                                    "body":
+                                    {"x": {"kind": "var", "id": {"idx": 34}},
+                                     "kind":
+                                     "ret"}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.instHashable",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap", "fn": "Mceliece.GF.instHashable._closed_0", "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.sys_t",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "4", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_7",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "7", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Int.ofNat",
+      "args": [{"kind": "var", "id": {"idx": 1}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 2}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.toNat._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.toNat",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tagged"}, "borrow": false}],
+   "name": "Mceliece.GF.bitrev._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value": {"x": {"idx": 1}, "kind": "unbox"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.bitrev",
+      "args": [{"kind": "var", "id": {"idx": 2}}]},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value": {"x": {"idx": 3}, "type": {"kind": "uint16"}, "kind": "box"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.pk_nrows",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "48", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_10",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "decide", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_25",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_24",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_6",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.instReprGF.repr._redArg._closed_5",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.instReprGF.repr._redArg._closed_3",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 2,
+        "name": "Std.Format.append",
+        "cidx": 5},
+       "args":
+       [{"kind": "var", "id": {"idx": 2}}, {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_7",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_6",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_2",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.isValid._autoParam._closed_1",
+       "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "fap",
+        "fn": "Mceliece.GF.isValid._autoParam._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "fap",
+         "fn": "Lean.Name.mkStr4",
+         "args":
+         [{"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "object"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Mceliece.loadGF._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.loadGF",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 1},
+      "persistent": false,
+      "n": 1,
+      "kind": "dec",
+      "checkRef": false,
+      "body":
+      {"x": {"idx": 4},
+       "value": {"x": {"idx": 3}, "type": {"kind": "uint16"}, "kind": "box"},
+       "type": {"kind": "tagged"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_21",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_20",
+     "args": []},
+    "type": {"kind": "tobject"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_5",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Array.push",
+       "args":
+       [{"kind": "erased"},
+        {"kind": "var", "id": {"idx": 2}},
+        {"kind": "var", "id": {"idx": 1}}]},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_5",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"kind": "fap", "fn": "Array.empty", "args": [{"kind": "erased"}]},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.storeGF",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "UInt16.toUInt8",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint8"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 3},
+     "value": {"value": {"value": "8", "kind": "num"}, "kind": "lit"},
+     "type": {"kind": "uint16"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 4},
+      "value":
+      {"kind": "fap",
+       "fn": "UInt16.shiftRight",
+       "args":
+       [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 3}}]},
+      "type": {"kind": "uint16"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 5},
+       "value":
+       {"kind": "fap",
+        "fn": "UInt16.toUInt8",
+        "args": [{"kind": "var", "id": {"idx": 4}}]},
+       "type": {"kind": "uint8"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 6},
+        "value":
+        {"kind": "fap", "fn": "Mceliece.storeGF._closed_0", "args": []},
+        "type": {"kind": "object"},
+        "kind": "vdecl",
+        "body":
+        {"x": {"idx": 7},
+         "value": {"x": {"idx": 2}, "type": {"kind": "uint8"}, "kind": "box"},
+         "type": {"kind": "tobject"},
+         "kind": "vdecl",
+         "body":
+         {"x": {"idx": 8},
+          "value":
+          {"kind": "fap",
+           "fn": "Array.push",
+           "args":
+           [{"kind": "erased"},
+            {"kind": "var", "id": {"idx": 6}},
+            {"kind": "var", "id": {"idx": 7}}]},
+          "type": {"kind": "object"},
+          "kind": "vdecl",
+          "body":
+          {"x": {"idx": 9},
+           "value": {"x": {"idx": 5}, "type": {"kind": "uint8"}, "kind": "box"},
+           "type": {"kind": "tobject"},
+           "kind": "vdecl",
+           "body":
+           {"x": {"idx": 10},
+            "value":
+            {"kind": "fap",
+             "fn": "Array.push",
+             "args":
+             [{"kind": "erased"},
+              {"kind": "var", "id": {"idx": 8}},
+              {"kind": "var", "id": {"idx": 9}}]},
+            "type": {"kind": "object"},
+            "kind": "vdecl",
+            "body":
+            {"x": {"kind": "var", "id": {"idx": 10}}, "kind": "ret"}}}}}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tagged"},
+   "params": [{"x": {"idx": 1}, "type": {"kind": "tobject"}, "borrow": false}],
+   "name": "Mceliece.GF.ofNat._boxed",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 2},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.ofNat",
+     "args": [{"kind": "var", "id": {"idx": 1}}]},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 1},
+     "persistent": false,
+     "n": 1,
+     "kind": "dec",
+     "checkRef": true,
+     "body":
+     {"x": {"idx": 3},
+      "value": {"x": {"idx": 2}, "type": {"kind": "uint16"}, "kind": "box"},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params":
+   [{"x": {"idx": 1}, "type": {"kind": "uint16"}, "borrow": false},
+    {"x": {"idx": 2}, "type": {"kind": "uint16"}, "borrow": false}],
+   "name": "Mceliece.GF.add",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 3},
+    "value":
+    {"kind": "fap",
+     "fn": "UInt16.xor",
+     "args":
+     [{"kind": "var", "id": {"idx": 1}}, {"kind": "var", "id": {"idx": 2}}]},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 3}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "uint16"},
+   "params": [],
+   "name": "Mceliece.GF.instInhabited",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "0", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "uint16"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "object"},
+   "params": [],
+   "name": "Mceliece.instReprGF.repr._redArg._closed_10",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "isValid", "kind": "str"}, "kind": "lit"},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.gfbits",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value": {"value": {"value": "12", "kind": "num"}, "kind": "lit"},
+    "type": {"kind": "tagged"},
+    "kind": "vdecl",
+    "body": {"x": {"kind": "var", "id": {"idx": 1}}, "kind": "ret"}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_4",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_3",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_2",
+      "args": []},
+     "type": {"kind": "object"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "fap",
+       "fn": "Mceliece.GF.isValid._autoParam._closed_1",
+       "args": []},
+      "type": {"kind": "object"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "fap",
+        "fn": "Mceliece.GF.isValid._autoParam._closed_0",
+        "args": []},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body":
+       {"x": {"idx": 5},
+        "value":
+        {"kind": "fap",
+         "fn": "Lean.Name.mkStr4",
+         "args":
+         [{"kind": "var", "id": {"idx": 4}},
+          {"kind": "var", "id": {"idx": 3}},
+          {"kind": "var", "id": {"idx": 2}},
+          {"kind": "var", "id": {"idx": 1}}]},
+        "type": {"kind": "tobject"},
+        "kind": "vdecl",
+        "body": {"x": {"kind": "var", "id": {"idx": 5}}, "kind": "ret"}}}}}}},
+  {"sorryDep": null,
+   "resultType": {"kind": "tobject"},
+   "params": [],
+   "name": "Mceliece.GF.isValid._autoParam._closed_22",
+   "kind": "fdecl",
+   "body":
+   {"x": {"idx": 1},
+    "value":
+    {"kind": "fap",
+     "fn": "Mceliece.GF.isValid._autoParam._closed_21",
+     "args": []},
+    "type": {"kind": "object"},
+    "kind": "vdecl",
+    "body":
+    {"x": {"idx": 2},
+     "value":
+     {"kind": "fap",
+      "fn": "Mceliece.GF.isValid._autoParam._closed_9",
+      "args": []},
+     "type": {"kind": "tobject"},
+     "kind": "vdecl",
+     "body":
+     {"x": {"idx": 3},
+      "value":
+      {"kind": "ctor",
+       "info":
+       {"usize": 0,
+        "ssize": 0,
+        "size": 0,
+        "name": "Lean.SourceInfo.none",
+        "cidx": 2},
+       "args": []},
+      "type": {"kind": "tagged"},
+      "kind": "vdecl",
+      "body":
+      {"x": {"idx": 4},
+       "value":
+       {"kind": "ctor",
+        "info":
+        {"usize": 0,
+         "ssize": 0,
+         "size": 3,
+         "name": "Lean.Syntax.node",
+         "cidx": 1},
+        "args":
+        [{"kind": "var", "id": {"idx": 3}},
+         {"kind": "var", "id": {"idx": 2}},
+         {"kind": "var", "id": {"idx": 1}}]},
+       "type": {"kind": "object"},
+       "kind": "vdecl",
+       "body": {"x": {"kind": "var", "id": {"idx": 4}}, "kind": "ret"}}}}}}]}
